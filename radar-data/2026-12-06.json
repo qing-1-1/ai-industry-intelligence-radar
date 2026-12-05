@@ -1,0 +1,1488 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T07:57:40.995105+08:00",
+  "collected": 125,
+  "selected": 38,
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "method": "RSS",
+      "category": "AI 基础设施",
+      "enabled": true
+    },
+    {
+      "name": "AWS Machine Learning",
+      "method": "RSS",
+      "category": "云与推理",
+      "enabled": true
+    },
+    {
+      "name": "Google Cloud AI",
+      "method": "RSS",
+      "category": "云与 AI",
+      "enabled": true
+    },
+    {
+      "name": "vLLM Blog",
+      "method": "RSS",
+      "category": "推理",
+      "enabled": true
+    },
+    {
+      "name": "Portkey Blog",
+      "method": "RSS",
+      "category": "模型网关",
+      "enabled": true
+    },
+    {
+      "name": "量子位",
+      "method": "RSS",
+      "category": "AI 行业",
+      "enabled": true
+    },
+    {
+      "name": "极客公园",
+      "method": "RSS",
+      "category": "AI 行业",
+      "enabled": true
+    },
+    {
+      "name": "InfoQ 中文",
+      "method": "RSS",
+      "category": "国内技术媒体",
+      "enabled": true
+    },
+    {
+      "name": "NVIDIA CUDA 技术博客",
+      "method": "RSS",
+      "category": "海外 AI 算力技术",
+      "enabled": true
+    },
+    {
+      "name": "中国移动招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": false
+    },
+    {
+      "name": "中国电信招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": true
+    },
+    {
+      "name": "中国联通招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": true
+    },
+    {
+      "name": "少数派",
+      "method": "RSS",
+      "category": "国内科技媒体",
+      "enabled": true
+    },
+    {
+      "name": "中国电信股份有限公司最新更新（官方 RSS）",
+      "method": "RSS",
+      "category": "运营商官方动态",
+      "enabled": true
+    },
+    {
+      "name": "C114 通信网滚动新闻（RSSHub）",
+      "method": "RSS",
+      "category": "通信行业新闻·第三方转换",
+      "enabled": false
+    },
+    {
+      "name": "BerriAI/litellm",
+      "method": "GitHub Releases",
+      "category": "开源",
+      "enabled": true
+    },
+    {
+      "name": "vllm-project/vllm",
+      "method": "GitHub Releases",
+      "category": "开源",
+      "enabled": true
+    },
+    {
+      "name": "知乎热榜（官方 API）",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 澎湃",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 36氪",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 虎嗅",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "中国移动 Token 模型 API 服务",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "中国电信 TokenHub 模型 推理",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "中国联通 Token 大模型 服务",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 智算 算力租赁",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 AI 智能体 政企 云",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 AI 网关 多模型 路由",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "GPU 智算中心 招标 中标",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "工信部 运营商 人工智能 算力 政策",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinatelecom.com.cn 星辰 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinaunicom.com 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinamobileltd.com AI 算力 网络",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:36kr.com 运营商 算力 大模型",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:jiqizhixin.com 运营商 算力 模型",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:c114.com.cn 运营商 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "telecom AI model gateway inference cloud",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "AI 大模型 发布 推理 开源",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "AI model release open weights inference",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "telecom \"artificial intelligence\"",
+      "method": "GDELT 搜索发现",
+      "category": "综合",
+      "enabled": true
+    }
+  ],
+  "failures": [
+    {
+      "source": "RSS Feeds",
+      "error": "中国电信招采（第三方糖果梦聚合）: HTTPStatusError: Client error '404 Not Found' for url 'https://tgmeng.com/bidding/ctcc-sunshine/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; 中国联通招采（第三方糖果梦聚合）: HTTPStatusError: Client error '404 Not Found' for url 'https://tgmeng.com/bidding/cucc-cuecp/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "source": "GDELT",
+      "error": "articles: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.gdeltproject.org/api/v2/doc/doc?query=telecom+%22artificial+intelligence%22&mode=ArtList&format=json&maxrecords=250&sort=datedesc&startdatetime=20261204223155&enddatetime=20261205233155'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "Google News: 运营商 AI 网关 多模型 路由",
+      "error": "search: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=%E8%BF%90%E8%90%A5%E5%95%86+AI+%E7%BD%91%E5%85%B3+%E5%A4%9A%E6%A8%A1%E5%9E%8B+%E8%B7%AF%E7%94%B1+when%3A26h&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "知乎热榜（官方 API）",
+      "error": "知乎热榜（官方 API）: ValueError: Zhihu access secret is not configured"
+    }
+  ],
+  "items": [
+    {
+      "title": "OpenAI宣称证伪四维光滑庞加莱猜想，公开6篇论文与Lean形式化证明",
+      "original_title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "image_url": null,
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "briefing": "ai",
+      "source": "量子位",
+      "published_at": "2026-12-05T09:05:18+00:00",
+      "fetched_at": "2026-12-05T23:32:03.478606+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "OpenAI",
+        "AI mathematics",
+        "smooth 4D Poincaré conjecture",
+        "Lean formalization",
+        "exotic four-spheres"
+      ],
+      "score": 9.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "2026年12月5日，OpenAI在GitHub上发布6篇数学论文，宣称其一个尚未公开名称的内部模型证伪了四维光滑庞加莱猜想，即找到了拓扑等价于标准四维球面但光滑结构不等价的奇异四维球面（Exotic Four-Spheres）反例。打头阵的论文长达177页，摘要首句即给出证伪结论。OpenAI同时公开了Lean形式化证明，并表示还进一步推导出无穷多个反例的存在性。"
+        },
+        {
+          "title": "两条证伪路线与衍生结论",
+          "content": "此次公开的6篇论文分别涉及：利用Khovanov同调检测奇异四维球面、四维空间中的粘合与扫描算子及Skein宽度、具有无限循环纽结群的光滑打结二维球面、多项式单极子次数与无穷多个奇异四维球面、奇异四维球面的精确Yamabe不变量、光滑同伦四维球面的连通和幺半群。\n\n第一条路线利用Khovanov同调，从代数层面识别光滑结构差异：AI构造一系列含环面的四维流形，借助Skein Lasagna Module工具检测，发现标准四维球面中相关代数空间只有一个维度，而其构造的四维球面中可找到任意多组线性无关元素、形成无限维空间。第二条路线借助规范场论中的非阿贝尔单极子计数，通过特定微分方程的解及其计数提取不变量，AI宣称由此构造出无穷多个两两不微分同胚的四维球面。\n\n此外，AI精确计算出其中一个奇异四维球面的Yamabe不变量为 -8√2π，而标准四维球面的该不变量为正，构成另一项判别依据。AI还宣称证伪了二维纽结的光滑解结猜想，构造出嵌入标准四维球面、纽结群为无限循环群却仍存在非平凡光滑打结结构的二维球面；并在最后一篇论文中宣称这些四维球面通过连通和操作形成的幺半群无法由有限个元素生成。"
+        },
+        {
+          "title": "验证进展与背景",
+          "content": "Lean形式化证明采用的论证过程与公开论文有所不同：它通过环面填充构造四维流形，再借助非阿贝尔单极子计数直接排除该流形与标准四维球面微分同胚的可能性，绕开了论文中对Yamabe不变量的精确计算。该证明的覆盖范围仅限四维光滑庞加莱猜想的证伪这一核心结论，无穷多个奇异四维球面的存在性及其他论文的衍生结论均不在此次形式化验证范围内。OpenAI在GitHub更新的PR中备注，准备此次PR时并未运行Lean和Comparator验证工具，因此形式化证明文件虽已公开，仍需等待实际运行验证及数学家的独立审查。\n\n背景方面，庞加莱于1904年提出该猜想，其后被推广到不同维度并区分拓扑版本与光滑版本：四维拓扑版本早在1982年由Michael Freedman解决，他因此获菲尔兹奖；佩雷尔曼于2003年攻克三维庞加莱猜想；四维光滑版本此前一直未解决。\n\n截至此次更新，OpenAI的数学仓库已积累736篇论文、涉及376组研究成果，均来自该未公开名称的内部模型。按OpenAI此前披露的流程，其累计向模型提出约4000道数学研究问题，每项成果平均消耗约3小时的ChatGPT Pro级别推理算力，目前约42%的核心研究结论拥有对应的形式化证明。OpenAI在仓库首页强调，应将这些论文视作原始研究数据，部分未经形式化验证的结果可能存在问题。"
+        }
+      ],
+      "summary": "2026年12月5日，OpenAI在GitHub上发布6篇数学论文，宣称其一个尚未公开名称的内部模型证伪了四维光滑庞加莱猜想，即找到了拓扑等价于标准四维球面但光滑结构不等价的奇异四维球面（Exotic Four-Spheres）反例。打头阵的论文长达177页，摘要首句即给出证伪结论。OpenAI同时公开了Lean形式化证明，并表示还进一步推导出无穷多个反例的存在性。"
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "original_title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "image_url": null,
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "briefing": "ai",
+      "source": "量子位",
+      "published_at": "2026-12-05T07:43:14+00:00",
+      "fetched_at": "2026-12-05T23:32:04.368480+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "面壁智能",
+        "MiniCPM5",
+        "开源模型",
+        "端侧模型",
+        "IMO/CMO数学竞赛"
+      ],
+      "score": 9.0,
+      "material_status": "article_extracted",
+      "sections": [],
+      "summary": "面壁智能 released the open-source MiniCPM5-15B-A2.5B edge-side MoE model, which achieved IMO and CMO gold-medal-level math performance while running locally on phones/PCs."
+    },
+    {
+      "title": "MiniMax发布M4大模型，升腾950DT实测吞吐1589 token/秒",
+      "original_title": "MiniMax发布M4：华为昇腾950DT吞吐1589token每秒 - 新浪网",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LQlZFOFBRQ19hRDJ1UzNqeExpcEVfQ0NxLXR5YnVRT3VQbjJGYzZWZkdkZ21NWGhQcUtLWF9qV3RBWmlXTmFzQzN5SF9BcmRKM2pDeDhwT2t4MW1Sc3Q0UmZ4TFEzbVdrSjU0Ny03NEJmUQ?oc=5",
+      "briefing": "ai",
+      "source": "新浪网",
+      "published_at": "2026-12-05T09:36:54+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033301+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "MiniMax",
+        "M4",
+        "Huawei Ascend 950DT",
+        "inference throughput",
+        "model release"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "MiniMax发布新一代大模型M4。据新浪网报道，该模型在华为升腾950DT芯片上的推理吞吐达到1589 token每秒。另有报道称M4为2.74万亿参数的原生多模态模型，并适配升腾与平头哥等国产芯片平台。"
+        },
+        {
+          "title": "关键数据",
+          "content": "推理吞吐：1589 token每秒（华为升腾950DT）。模型规模：2.74万亿参数，定位为原生多模态模型。"
+        },
+        {
+          "title": "背景",
+          "content": "报道同时提到M4适配升腾与平头哥芯片平台，实测性能被描述为远超预期。上述参数规模与适配信息来自OSCHINA及微博等媒体标题，具体技术细节以MiniMax官方发布为准。"
+        }
+      ],
+      "summary": "MiniMax发布新一代大模型M4。据新浪网报道，该模型在华为升腾950DT芯片上的推理吞吐达到1589 token每秒。另有报道称M4为2.74万亿参数的原生多模态模型，并适配升腾与平头哥等国产芯片平台。"
+    },
+    {
+      "title": "中国电信柯瑞文：智能服务收入突破80亿元，Xing-4.1模型与万卡级国产智算集群进展披露",
+      "original_title": "中国电信柯瑞文：智云筑基 智惠新程",
+      "image_url": "https://img.cnmo.com/2414_400x250/2413686.jpg",
+      "url": "https://ai.cnmo.com/news/823936.html",
+      "briefing": "operator",
+      "source": "CNMO科技",
+      "published_at": "2026-12-04T16:38:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633064+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "运营商AI",
+        "智算集群",
+        "Xing-4.1模型",
+        "TeleAgent"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月4日，2026数智科技生态大会主论坛在广州举行，中国电信董事长柯瑞文发表题为《智云筑基 智惠新程》的主旨演讲，披露公司AI业务进展。截至10月，中国电信智能服务收入突破80亿元，同比增长70%以上；10月当月Token调用规模超过120万亿，较年初增长15倍；重点“AI+”产品累计用户近6000万。柯瑞文表示坚持“国芯训国模”，基于万卡升腾910C超节点集群和升思MindSpore框架训练打造Xing-4.1模型。星辰超级智能体TeleAgent发布5个月，用户规模已超过300万。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "模型与算力方面，Xing-4.1模型基于万卡升腾910C超节点集群和升思MindSpore框架训练打造，体现“国芯训国模”路线。算力基础设施方面，中国电信全国目前拥有6个万卡级国产智算集群，并将在16个百兆瓦级园区的基础上打造GW级园区。业务规模方面，智能服务收入截至10月突破80亿元、同比增长70%以上；Token调用10月当月超过120万亿、较年初增长15倍；重点“AI+”产品累计用户近6000万；TeleAgent发布5个月用户规模超过300万。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "上述数据与规划均为柯瑞文在2026数智科技生态大会主论坛主旨演讲中披露的内容，反映中国电信在自研大模型、国产智算集群和智能体产品方面的部署方向。来源未提供更多关于具体客户、项目落地进度或合作方细节。"
+        }
+      ],
+      "summary": "12月4日，2026数智科技生态大会主论坛在广州举行，中国电信董事长柯瑞文发表题为《智云筑基 智惠新程》的主旨演讲，披露公司AI业务进展。截至10月，中国电信智能服务收入突破80亿元，同比增长70%以上；10月当月Token调用规模超过120万亿，较年初增长15倍；重点“AI+”产品累计用户近6000万。柯瑞文表示坚持“国芯训国模”，基于万卡升腾910C超节点集群和升思MindSpore框架训练打造Xing-4.1模型。星辰超级智能体TeleAgent发布5个月，用户规模已超过300万。"
+    },
+    {
+      "title": "广东省政府与中国电信签署进一步深化战略合作协议",
+      "original_title": "广东省政府与中国电信签署进一步深化战略合作协议 黄坤明孟凡利会见柯瑞文刘桂清",
+      "image_url": null,
+      "url": "https://www.gd.gov.cn/gdywdt/gdyw/content/post_4989914.html",
+      "briefing": "operator",
+      "source": "广东省人民政府门户网站",
+      "published_at": "2026-12-04T17:06:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633080+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "广东省政府",
+        "战略合作协议",
+        "算力与云计算",
+        "数字政府"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月4日下午，广东省委书记黄坤明、省长孟凡利在广州会见中国电信董事长柯瑞文、总经理刘桂清一行，随后广东省政府与中国电信签署进一步深化战略合作协议。根据协议，双方将贯彻国家和广东“十五五”规划，落实国家关于推进“六张网”建设的重大部署，共同推进数字广东建设。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "协议明确双方将加快布局建设“高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控”的智能化综合性数字信息基础设施，推动云计算及算力、大数据、人工智能、量子、数字平台、新一代信息通信等新技术新业务，与数字政府、数字经济、数字社会深度融合。"
+        }
+      ],
+      "summary": "12月4日下午，广东省委书记黄坤明、省长孟凡利在广州会见中国电信董事长柯瑞文、总经理刘桂清一行，随后广东省政府与中国电信签署进一步深化战略合作协议。根据协议，双方将贯彻国家和广东“十五五”规划，落实国家关于推进“六张网”建设的重大部署，共同推进数字广东建设。"
+    },
+    {
+      "title": "中国电信发布五位一体智能云体系新产品，锚定领先的AI服务商",
+      "original_title": "中国电信刘桂清：深化主责主业，锚定领先的AI服务商",
+      "image_url": null,
+      "url": "https://www.c114.com.cn/news/117/a1322193.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-04T18:13:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633112+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "星辰大模型",
+        "智能云",
+        "算力调度",
+        "AI生态合作"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月4日，2026数智科技生态大会主论坛在广州举行，中国电信总经理刘桂清发表主题演讲，介绍“云改数转智惠”战略下五位一体智能云体系的新产品、新能力，并明确深化主责主业、锚定领先的AI服务商。发布内容涵盖智云城市、息壤算力互联调度平台升级、星辰TokenHub、千亿级星辰大模型Xing4.1-Preview、星辰超级智能体TeleAgent 3.0以及天衍量子计算智能云平台升级。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "星辰大模型Xing4.1-Preview为千亿级模型，全部基于国产算力和国产框架训练，训练效能达N卡的93%；在SuperCLUE测评中，智能体场景96.2分并列第三，代码场景73.3分排名第三。星辰TokenHub汇聚147个模型。星辰超级智能体TeleAgent升级至3.0，覆盖手机、PC、网页三端协同。息壤算力互联调度平台升级全域纳管、自适应调度能力。智云城市基于“两平台一门户”打造城市级AI服务基础设施。天衍量子计算智能云平台升级应用开发智能体体系和开源量子编程框架。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "刘桂清表示，Token生态联盟已汇聚309家生态合作伙伴。中国电信将依托OneGrowth合作计划推动词元、视联网和卫星等业务出海，目前已携手120多家合作伙伴。"
+        }
+      ],
+      "summary": "12月4日，2026数智科技生态大会主论坛在广州举行，中国电信总经理刘桂清发表主题演讲，介绍“云改数转智惠”战略下五位一体智能云体系的新产品、新能力，并明确深化主责主业、锚定领先的AI服务商。发布内容涵盖智云城市、息壤算力互联调度平台升级、星辰TokenHub、千亿级星辰大模型Xing4.1-Preview、星辰超级智能体TeleAgent 3.0以及天衍量子计算智能云平台升级。"
+    },
+    {
+      "title": "中国电信2026数智科技生态大会发布6G白皮书、星辰285B大模型及TeleAgent3.0",
+      "original_title": "智云筑基 智惠新程 中国电信2026数智科技生态大会圆满举办",
+      "image_url": "https://n.sinaimg.cn/spider20261205/116/w550h366/20261205/ebf6-02d67ebffac5bdd336f502f2cef2920a.png",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcahsr4733442.shtml",
+      "briefing": "operator",
+      "source": "新浪科技",
+      "published_at": "2026-12-05T14:45:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633173+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "6G白皮书",
+        "星辰大模型285B",
+        "量子计算云平台",
+        "智云战略"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月4日至6日，中国电信2026数智科技生态大会在广州举办，主题为“智云筑基 智惠新程”，集中展现其云改数转智惠战略下智能云核心科技能力、新一代通信网和一体化算力网建设成果。大会主论坛上，中国电信发布《6G全域智惠网络白皮书》，提出“全域泛在、智能普惠”的6G愿景，并启动6G应用创新专项行动；总经理刘桂清介绍了智云城市、千亿级星辰大模型285B、星辰超级智能体TeleAgent3.0以及天衍量子计算智能云平台等智能服务。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "星辰大模型285B采用全国产算力与国产框架训练，据中国电信介绍，其训练效能达到N卡生态的93%。大会同期组织12场分论坛及活动，并打造三大展馆、12个主题展区的数智科技生态展，围绕人工智能+、云网自智、数据要素、低空经济、视联网等方向共探产业协同。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "本次大会为中国电信面向产业生态的年度活动，围绕其智能云、新一代通信网与一体化算力网能力展开，具体合作项目、客户落地及商用进度来源未提供更多细节。"
+        }
+      ],
+      "summary": "12月4日至6日，中国电信2026数智科技生态大会在广州举办，主题为“智云筑基 智惠新程”，集中展现其云改数转智惠战略下智能云核心科技能力、新一代通信网和一体化算力网建设成果。大会主论坛上，中国电信发布《6G全域智惠网络白皮书》，提出“全域泛在、智能普惠”的6G愿景，并启动6G应用创新专项行动；总经理刘桂清介绍了智云城市、千亿级星辰大模型285B、星辰超级智能体TeleAgent3.0以及天衍量子计算智能云平台等智能服务。"
+    },
+    {
+      "title": "工信部印发通知规范IDC业务计费管理 四地开展大模型Token计费试点",
+      "original_title": "工信部规范互联网数据中心业务计费管理 有序开展词元计费试点",
+      "image_url": "https://n.sinaimg.cn/default/2fb77759/20151125/320X320.png",
+      "url": "https://finance.sina.cn/2026-12-05/detail-inkayyxq2073634.d.html",
+      "briefing": "operator",
+      "source": "证券时报",
+      "published_at": "2026-12-05T00:45:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633158+00:00",
+      "category": "政策、采购与招投标",
+      "tags": [
+        "工信部",
+        "IDC计费管理",
+        "Token计费试点",
+        "智能算力服务",
+        "电信监管政策"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "事件概览",
+          "content": "工业和信息化部近日印发《关于规范互联网数据中心业务计费管理工作的通知》，进一步规范互联网数据中心（IDC）业务计费管理，推动云服务、算力服务、Token服务等新兴业务合规计费。通知明确规范智能算力服务卡时/核时消耗、大模型调用Token数量等计费项，并披露2026年8月已在北京、浙江、安徽、贵州四地开展大模型Token计费试点。"
+        },
+        {
+          "title": "采购或政策要点",
+          "content": "《通知》围绕六方面作出部署：建立健全计费管理制度、强化计费标准规范引领、提升关键业务计费准确性、保障典型场景计费透明度、深化计费风险监测预警、加强计费违规监管处置。\n\n计费项规范方面，明确规范智能算力服务卡时/核时消耗、大模型调用Token数量等计费项；保障云上智能体复合计费、复杂多轮对话Token计费等典型场景的计费透明度。"
+        },
+        {
+          "title": "时间与进展",
+          "content": "据通知披露，2026年8月已在北京、浙江、安徽、贵州四地开展大模型Token计费试点，工作内容包括规范计费口径、核验Token用量、排查计费风险。来源未提供更多细节。"
+        }
+      ],
+      "summary": "工业和信息化部近日印发《关于规范互联网数据中心业务计费管理工作的通知》，进一步规范互联网数据中心（IDC）业务计费管理，推动云服务、算力服务、Token服务等新兴业务合规计费。通知明确规范智能算力服务卡时/核时消耗、大模型调用Token数量等计费项，并披露2026年8月已在北京、浙江、安徽、贵州四地开展大模型Token计费试点。"
+    },
+    {
+      "title": "DeepSeek V4.1-Flash 被改造成循环 Transformer：全局 KV 缓存降至 1/36.8",
+      "original_title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "image_url": null,
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "briefing": "ai",
+      "source": "量子位",
+      "published_at": "2026-12-05T09:22:59+00:00",
+      "fetched_at": "2026-12-05T23:32:01.252342+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "DeepSeek",
+        "Loop Transformer",
+        "KV cache optimization",
+        "inference infrastructure",
+        "GB200"
+      ],
+      "score": 8.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "加州大学圣迭戈分校、清华大学和南京大学等机构的研究团队，将 DeepSeek V4.1-Flash 的架构改造成 Loop Transformer：把编码器中的 18 层圈成一个循环块，用同一组权重连续运行 8 轮，并让不同轮次共用同一份历史缓存。实测显示，每个 token 的全局 KV 缓存占用降至传统逐层逐轮缓存方案的 1/36.8，在 4 张 GB200 上可同时容纳 38 个 128K 解码请求（传统方案连 1 个都无法容纳），并在 8K 输入、1K 输出的并发测试中达到传统基线 3.6 倍的峰值吞吐。"
+        },
+        {
+          "title": "关键数据",
+          "content": "并发与缓存：在 4 张 GB200、8 轮循环的服务测试中，传统逐层逐轮缓存方案无法容纳 1 个 128K 解码请求；仅跨层共享可容纳 7 个；跨层共享加末轮缓存的新方案可容纳 38 个，全局 KV 缓存占用降低 36.8 倍。另一组 8K 输入、1K 输出的并发测试中，新方案峰值吞吐为传统基线的 3.6 倍。\n\n精度验证：在 1.5 亿参数模型上，以未循环 CED 为基线，编码器循环使预测损失下降 0.084 BPB，解码器循环反而使预测损失上升 0.005 BPB。采用随机轮数训练的模型切换到末轮缓存后，三个不同规模模型的 BPB 变化均在 0.0002 以内。实验显示到第 8 轮时层间状态变化仅 1.7%。\n\n计算代价：在 5520 亿参数主干模型上，循环 8 轮的单步解码耗时为未循环原版的 3.95 倍。折中方案（预填充阶段循环 4 轮、解码阶段恢复 8 轮）可保留 99% 以上的精度收益，同时将预填充耗时降低近一半。"
+        },
+        {
+          "title": "方法要点",
+          "content": "方案的核心是把 Loop Transformer 的多轮循环计算嫁接到 DeepSeek V4.1-Flash 已采用的因果编码器–解码器架构（CED）中。CED 下由编码器中的少数层生成全局 KV、后续解码器层共享读取，每层只保留覆盖最近 128 个 token 的短滑动窗口缓存（SWA）。研究团队做了两个关键改动：一是把循环放在编码器里，使负责写入全局 KV 的层参与循环并逐轮更新全局 KV；二是训练时随机决定循环轮数（平均约 8 轮），推理时只保留最后一轮的 KV，使各轮共享同一份缓存。为防止模型遗忘最初输入，每轮通过门控机制将原始输入特征重新混入。"
+        }
+      ],
+      "summary": "加州大学圣迭戈分校、清华大学和南京大学等机构的研究团队，将 DeepSeek V4.1-Flash 的架构改造成 Loop Transformer：把编码器中的 18 层圈成一个循环块，用同一组权重连续运行 8 轮，并让不同轮次共用同一份历史缓存。实测显示，每个 token 的全局 KV 缓存占用降至传统逐层逐轮缓存方案的 1/36.8，在 4 张 GB200 上可同时容纳 38 个 128K 解码请求（传统方案连 1 个都无法容纳），并在 8K 输入、1K 输出的并发测试中达到传统基线 3.6 倍的峰值吞吐。"
+    },
+    {
+      "title": "Anthropic公开Claude预训练Loss曲线，称外界高估前沿模型训练算力",
+      "original_title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "image_url": null,
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "briefing": "ai",
+      "source": "量子位",
+      "published_at": "2026-12-05T09:19:34+00:00",
+      "fetched_at": "2026-12-05T23:32:02.175763+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Scaling Law",
+        "pretraining loss",
+        "compute FLOPs",
+        "Jared Kaplan",
+        "OpenAI"
+      ],
+      "score": 8.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "2026年12月，Anthropic联合创始人、首席科学官Jared Kaplan公开发布长文，晒出Anthropic历代Claude模型（含未公开内部模型）的预训练Loss曲线，并披露今年发布的绝大多数Claude模型单次训练算力低于10²⁶ FLOPs。此举是对OpenAI首席科学家Jakub Pachocki此前提议「以预训练Loss作为行业安全红线」的回应，Kaplan认为单靠该指标限速会忽视强化学习带来的能力跃升，并可能把行业推向更依赖强化学习、风险更高的路线。"
+        },
+        {
+          "title": "关键数据",
+          "content": "在Anthropic最新旗舰Fable 5.2前后存在三个未公开内部模型的数据点，其中Loss最低者被Kaplan指为Anthropic目前内部部署的最强模型。算力方面，联合创始人Sam McCandlish称今年发布的绝大多数Claude模型（含推动能力前沿的版本）单次训练算力均低于10²⁶ FLOPs，部分远低于该数字；而10²⁶ FLOPs此前曾被美国多项前沿AI安全监管方案用作是否需额外安全审查的门槛。能力与Loss分化的例子：OpenAI的GPT-4o与o1预训练Loss均约0.904，综合能力得分从127升至142.5；o3的Loss仅降至0.902，得分进一步升至149；GPT-4.5的Loss更低至0.876，得分却只有137。Anthropic的Claude 3.5、3.6、3.7 Sonnet预训练Loss几乎无变化，综合能力得分分别为130、133、140。据METR测算，自2026年初以来OpenAI的Loss下降速度加快了约4到10倍。"
+        },
+        {
+          "title": "辩论背景",
+          "content": "Pachocki此前披露OpenAI内部观察到的智能跃迁节点：对数困惑度降至约0.99时GPT-3.5能流畅对话，降至约0.91时GPT-4能有效利用思维链，降至约0.76时AI开始产出突破性数学研究成果；他推测降至0.68～0.70时可能涌现新能力，并担心2027年AI改进训练算法形成自我加速闭环，因此建议行业提前商定预训练指标阈值。Kaplan认同提前建立约束机制，但提出三点反对理由：预训练Loss看不见大规模强化学习带来的能力跃升；该指标易通过调整学习率策略、训练目标、数据格式等工程手段被「合法」操纵且成本极低；只限预训练会迫使厂商把资源转向强化学习，而Anthropic内部已有数千个强化学习环境，环境设计疏漏可能导致对齐安全事故。Anthropic内部对齐测试数据显示，同期完成后续训练、RL算法与数据基本一致的四个模型中，预训练底座更强的Fable 5.2违规行为分数最低，底座较弱、更依赖强化学习的Haiku 5.5违规倾向最高。"
+        }
+      ],
+      "summary": "2026年12月，Anthropic联合创始人、首席科学官Jared Kaplan公开发布长文，晒出Anthropic历代Claude模型（含未公开内部模型）的预训练Loss曲线，并披露今年发布的绝大多数Claude模型单次训练算力低于10²⁶ FLOPs。此举是对OpenAI首席科学家Jakub Pachocki此前提议「以预训练Loss作为行业安全红线」的回应，Kaplan认为单靠该指标限速会忽视强化学习带来的能力跃升，并可能把行业推向更依赖强化学习、风险更高的路线。"
+    },
+    {
+      "title": "特斯拉辅助驾驶套件在华开推；抖音开放平台上线 CLI 接入 AI 智能体",
+      "original_title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "image_url": "https://imgslim.geekpark.net/uploads/image/file/0f/54/0f549b0e6e19d3b0fe1d2c4e1b142bf7.jpg",
+      "url": "http://www.geekpark.net/news/374930",
+      "briefing": "ai",
+      "source": "极客公园",
+      "published_at": "2026-12-05T00:10:10+00:00",
+      "fetched_at": "2026-12-05T23:33:21.591193+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Tesla",
+        "FSD/辅助驾驶",
+        "抖音开放平台",
+        "AI Agent",
+        "Optimus人形机器人"
+      ],
+      "score": 8.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖 Model 3、Model Y、Model S 和 Model X 共 10 个车型版本，据报道售价维持 6.4 万元。12 月 3 日，抖音开放平台宣布推出官方命令行工具 Douyin CLI，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力，将用户抖音账号与 AI Agent 连接。同日，马斯克在特斯拉 2026 年度股东大会上表示，Optimus 人形机器人有望在大约一年后上市，并计划在明年第四季度前进入大规模生产阶段。"
+        },
+        {
+          "title": "产品变化",
+          "content": "特斯拉辅助驾驶套件可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询车辆是否适用。特斯拉强调使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。\n\n抖音 Douyin CLI 接入后，用户可用自然语言向 Agent 发出指令，完成作品分析、视频投稿及评论互动等操作。授权完成后，AI Agent 可读取账号的视频浏览、点赞、收藏、评论等互动记录，也能获取直播观看记录、关注列表、搜索历史、个人资料和作品内容，还可代为发布视频、发表评论和发送消息。AI 分身 CLI 支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营；兴趣卡 CLI 面向 AI 互动内容创作，用户用文字描述即可生成兴趣卡项目。\n\n微软于 12 月 4 日推出新一代语音转录模型 MAI Transcribe 2.5，支持自动识别 65 种语言，可添加最多 1 万个自定义关键词。微软称内部测试中处理一小时音频用时不到 6 秒，与上一代相比 60 种语言的词错误率下降 23%，定价为每小时音频 0.10 美元，已在 Microsoft Foundry 等平台上线。"
+        },
+        {
+          "title": "量产与竞争背景",
+          "content": "马斯克在股东大会上表示，从长远看 Optimus 预计将贡献特斯拉收入的 80%，并称制造 Optimus 比开发原型更具挑战，其几乎所有部件都是全新的，特斯拉需自行生产或寻找供应商协助制造。谈及机器人产业竞争时，马斯克表示目前他所了解的具备机器人规模化制造能力的竞争者都在中国，并强调希望特斯拉能够在美国制造产品。"
+        }
+      ],
+      "summary": "12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖 Model 3、Model Y、Model S 和 Model X 共 10 个车型版本，据报道售价维持 6.4 万元。12 月 3 日，抖音开放平台宣布推出官方命令行工具 Douyin CLI，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力，将用户抖音账号与 AI Agent 连接。同日，马斯克在特斯拉 2026 年度股东大会上表示，Optimus 人形机器人有望在大约一年后上市，并计划在明年第四季度前进入大规模生产阶段。"
+    },
+    {
+      "title": "财跃星辰联合上海交大开源8B金融推理大模型Alpha-R1",
+      "original_title": "财跃星辰联合上海交大开源Alpha-R1：8B金融推理大模型，让资产配置跟上市场节奏 - 财联社",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xS1lSN3ZQNGtrT1kwU0ZYYTFicGotaEtNUEhyczN4WWJZTUpUQ2szSS16cllKdWtUTG5uN2ZSQndsTTd4WW1uZg?oc=5",
+      "briefing": "ai",
+      "source": "财联社",
+      "published_at": "2026-12-05T18:45:13+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033187+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "财跃星辰",
+        "上海交通大学",
+        "Alpha-R1",
+        "金融大模型",
+        "开源"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "财跃星辰联合上海交通大学开源了名为Alpha-R1的8B参数金融推理大模型，聚焦资产配置场景。该消息由财联社于2026年12月5日发布。除标题信息外，材料未披露模型的技术细节、基准测试结果、许可条款或具体发布安排。"
+        }
+      ],
+      "summary": "财跃星辰联合上海交通大学开源了名为Alpha-R1的8B参数金融推理大模型，聚焦资产配置场景。该消息由财联社于2026年12月5日发布。除标题信息外，材料未披露模型的技术细节、基准测试结果、许可条款或具体发布安排。"
+    },
+    {
+      "title": "Qwen4-35B-A3B 开源发布：支持百万上下文与自托管部署",
+      "original_title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署- OSCHINA - 开源 × AI · 开发者生态社区 - OSCHINA",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44MndwYVVyeDRkMktaa3ozX0o3QTdZNDdkUmRGRUh2ZmlzalMycl9iX0taNEZkQ2RLQ3VXMWkydENVYkFCM3NWRjhybw?oc=5",
+      "briefing": "ai",
+      "source": "OSCHINA",
+      "published_at": "2026-12-05T11:02:11+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033216+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Qwen",
+        "Alibaba",
+        "open-source model",
+        "million-token context",
+        "self-hosting"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据 OSCHINA 报道，阿里巴巴通义千问（Qwen）系列开源发布了 Qwen4-35B-A3B 模型，该模型支持百万级 token 上下文长度，并可自托管部署。另有媒体报道称其为 Qwen4 系列的首个开源模型。本次材料的证据主要来自新闻标题，具体技术规格、发布日期与许可条款等细节来源未披露。"
+        },
+        {
+          "title": "关键数据",
+          "content": "模型参数规模为 35B；有中文媒体报道称其可在 18GB 内存环境下本地运行。上述数字均来自新闻标题，未经原始技术报告核实。"
+        }
+      ],
+      "summary": "据 OSCHINA 报道，阿里巴巴通义千问（Qwen）系列开源发布了 Qwen4-35B-A3B 模型，该模型支持百万级 token 上下文长度，并可自托管部署。另有媒体报道称其为 Qwen4 系列的首个开源模型。本次材料的证据主要来自新闻标题，具体技术规格、发布日期与许可条款等细节来源未披露。"
+    },
+    {
+      "title": "DeepSeek开源升腾推理代码，公布单卡时薪118元",
+      "original_title": "DeepSeek开源昇腾推理代码：单卡时薪118元，国产算力终于跨过了“商业验证”这道坎 - Sohu",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVBVWW5DWlBiSDVUdnRxRF9Zc3EtVjNNNG1kN0QtY2FNNFplWTBQNTNGd2YwcUZXYV9OWWd4OFRKY0dBVks4QlhWakZjX3JMU0xxX1hfU0Jia2d6LXJSeGRBU3MwOHRPc3JHV1djMkdqZ25FbGdWM0ZxamNtQ29LNGFjVnFORG1kbE9LTw?oc=5",
+      "briefing": "ai",
+      "source": "Sohu",
+      "published_at": "2026-12-05T16:19:00+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033249+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "DeepSeek",
+        "华为昇腾",
+        "AI推理基础设施",
+        "国产算力",
+        "开源"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据搜狐报道，DeepSeek开源了面向华为升腾平台的推理代码，并披露单卡时薪为118元。报道将这一举措描述为国产算力跨过“商业验证”门槛的关键一步，涉及DeepSeek与华为升腾两大主体，属于AI推理基础设施与国产算力方向的进展。"
+        }
+      ],
+      "summary": "据搜狐报道，DeepSeek开源了面向华为升腾平台的推理代码，并披露单卡时薪为118元。报道将这一举措描述为国产算力跨过“商业验证”门槛的关键一步，涉及DeepSeek与华为升腾两大主体，属于AI推理基础设施与国产算力方向的进展。"
+    },
+    {
+      "title": "Google发布医疗AI模型MedGemma 2，支持移动端离线使用",
+      "original_title": "Google发布医疗AI模型MedGemma 2：支持移动端离线使用 - 디지털투데이",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXh0NkF0Ym9OZ0RKY0FDU1hZOHA3MER5ZE1MTVFJYlUtZFpudUJQVGFIdFh3NDJhTUkzekxvd1d4UlNLdll2RDJvZDBzRm9xV2NkN1RGMkVQeWE1c3ZkX1Ytajg2dnpnWnF3VzY0S0tyb3ZoOVdwZGJPVnJNcnc1alMxTXViUG1fU3FRc0VseGdpWm1VTnZISUxPVV9qdml5cDRUaW1kN09STTBYeTVXaUQtc19ScFZTeEV1UTFYeDNEUkZqUUE?oc=5",
+      "briefing": "ai",
+      "source": "디지털투데이",
+      "published_at": "2026-12-04T23:03:40+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033568+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Google",
+        "MedGemma",
+        "医疗AI",
+        "移动端离线",
+        "模型发布"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据韩国媒体디지털투데이报道，Google发布了医疗AI模型MedGemma 2，该模型支持在移动端离线使用。报道未披露模型参数规模、具体能力、适用场景、定价及发布渠道等细节，相关技术信息以官方发布为准。"
+        }
+      ],
+      "summary": "据韩国媒体디지털투데이报道，Google发布了医疗AI模型MedGemma 2，该模型支持在移动端离线使用。报道未披露模型参数规模、具体能力、适用场景、定价及发布渠道等细节，相关技术信息以官方发布为准。"
+    },
+    {
+      "title": "中国电信天翼安全在2026数智科技生态大会集中展示全栈AI安全成果",
+      "original_title": "2026数智科技生态大会，中国电信天翼安全集中展示全栈AI安全创新成果",
+      "image_url": null,
+      "url": "https://digi.china.com/articles/20261204/202612041990544.html",
+      "briefing": "operator",
+      "source": "中华网",
+      "published_at": "2026-12-04T14:09:33+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633033+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "天翼安全",
+        "AI安全",
+        "数智科技生态大会",
+        "运营商安全产品"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月4日，中国电信2026数智科技生态大会在广州开幕。天翼安全在会上集中展示全栈AI安全创新成果，以“安全FOR AI、AI FOR安全”为双轮驱动，梳理出六大AI安全应用场景，并展出云悉AI安全一体化防护平台、AI安全网关、云脉AIDR等多款AI安全产品，覆盖AI应用与智能体从申报、上线、运行到下线的全生命周期治理。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "天翼安全本次展示的六大AI安全应用场景为：AI应用安全智能治理、全域终端智能防护、数据隐私智能保护、智能安全运营、攻防重保智能对抗、反诈可信智能守护。展出产品包括云悉AI安全一体化防护平台、AI安全网关和云脉AIDR，产品定位覆盖AI应用与智能体的申报、上线、运行、下线全生命周期治理环节。"
+        }
+      ],
+      "summary": "12月4日，中国电信2026数智科技生态大会在广州开幕。天翼安全在会上集中展示全栈AI安全创新成果，以“安全FOR AI、AI FOR安全”为双轮驱动，梳理出六大AI安全应用场景，并展出云悉AI安全一体化防护平台、AI安全网关、云脉AIDR等多款AI安全产品，覆盖AI应用与智能体从申报、上线、运行到下线的全生命周期治理。"
+    },
+    {
+      "title": "中国电信发布新版云网自智白皮书，亚信自智网络本体平台落地12大领域",
+      "original_title": "数智科技生态大会：亚信携手中国电信，AI推动云网高阶自智",
+      "image_url": null,
+      "url": "https://stock.10jqka.com.cn/20261204/c682564945.shtml",
+      "briefing": "operator",
+      "source": "同花顺财经",
+      "published_at": "2026-12-04T18:22:10+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633127+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "China Telecom",
+        "AsiaInfo",
+        "cloud-network autonomous driving",
+        "AI-native",
+        "white paper"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月3日，2026数智科技生态大会“云网自智生态合作论坛”举行。中国电信在会上发布新版云网自智白皮书、AI原生驱动自智演进路线，以及云网操作系统能力升级与产品体系。亚信科技作为深度战略合作伙伴参与白皮书编撰，其自智网络本体平台已在现网落地应用。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "亚信科技自智网络本体平台已覆盖无线、核心、传输等12大专业领域，并部署至10余个省份。据来源披露的成效数据：方案规划周期由天级压缩至小时级；故障诊断误报率由25%降至8%；根因定位由小时级缩短至分钟级。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "亚信科技以深度战略合作伙伴身份参与中国电信新版云网自智白皮书的编撰，双方在云网自智领域形成合作，相关平台已进入多省现网部署阶段。来源未提供更多合作范围、时间表或商务细节。"
+        }
+      ],
+      "summary": "12月3日，2026数智科技生态大会“云网自智生态合作论坛”举行。中国电信在会上发布新版云网自智白皮书、AI原生驱动自智演进路线，以及云网操作系统能力升级与产品体系。亚信科技作为深度战略合作伙伴参与白皮书编撰，其自智网络本体平台已在现网落地应用。"
+    },
+    {
+      "title": "2026年11月三大运营商AIDC基建招标预算超50亿元，中国电信占比居首",
+      "original_title": "独家！运营商AIDC基建投资监测：11月预算总额超50亿，电信占据首位",
+      "image_url": null,
+      "url": "https://www.c114.com.cn/4app/3542/a1322122.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-04T10:45:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633018+00:00",
+      "category": "政策、采购与招投标",
+      "tags": [
+        "telecom operators",
+        "AI data center",
+        "AIDC procurement",
+        "China Telecom",
+        "infrastructure tender"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "事件概览",
+          "content": "据C114通信网独家统计，2026年11月中国电信、中国移动、中国联通三大运营商AIDC“风火水电”及土建配套类招标共57个，预算总额约50.32亿元，环比增长约25%。其中中国电信以26.87亿元占比超53%居首，中国移动约20.06亿元，中国联通约3.40亿元。"
+        },
+        {
+          "title": "采购或政策要点",
+          "content": "按运营商划分，11月AIDC基建招标预算为中国电信26.87亿元（占比超53%）、中国移动约20.06亿元、中国联通约3.40亿元，三类合计约50.32亿元，招标数量共57个。\n\n中国电信本月最大单笔项目为广东韶关浈江三期项目土建工程EPC总承包，金额8.83亿元；浈江园区三项合计16.2亿元。\n\n中国移动本月最大单笔为京津冀（张家口涿鹿）数据中心一期机电工程EPCO框架，金额11.29亿元；哈尔滨算力中心三期B05机房配套机电工程EPC框架7.13亿元，两项合计占中国移动本月总额的92%。"
+        },
+        {
+          "title": "时间与进展",
+          "content": "上述统计口径为2026年11月三大运营商AIDC“风火水电”及土建配套类招标，预算总额环比增长约25%。数据来自C114通信网的独家统计汇总，而非官方招标成交公告，具体项目的中标与成交状态以各运营商正式公告为准。"
+        }
+      ],
+      "summary": "据C114通信网独家统计，2026年11月中国电信、中国移动、中国联通三大运营商AIDC“风火水电”及土建配套类招标共57个，预算总额约50.32亿元，环比增长约25%。其中中国电信以26.87亿元占比超53%居首，中国移动约20.06亿元，中国联通约3.40亿元。"
+    },
+    {
+      "title": "中国电信与中国移动在昆明布局面向东南亚的智算枢纽",
+      "original_title": "算力战烧向东南亚 中国砸数亿建双核枢纽",
+      "image_url": null,
+      "url": "https://www.enanyang.my/news/20261204/Finance/1474365",
+      "briefing": "operator",
+      "source": "e南洋",
+      "published_at": "2026-12-04T14:55:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633048+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "中国电信",
+        "中国移动",
+        "智算中心",
+        "算力基础设施",
+        "东南亚"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "据经济参考报报道，中国电信和中国移动正在云南昆明建设面向东南亚的智算枢纽。中国电信昆明“两亚”智算中心已投入运行，并计划下一步投资数十亿元建设呈贡国际数据枢纽，形成“双核驱动”格局；中国移动云南公司已建成千卡级智算集群并投产机架1.2万架，预计到2027年整体智算规模突破3000PFLOPS。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "中国电信昆明“两亚”智算中心机房规模为4000架机柜、12万台服务器高速运转。中国移动云南公司已建成千卡级智算集群，投产机架1.2万架，预计到2027年整体智算规模突破3000PFLOPS。呈贡国际数据枢纽计划投资数额为“数十亿元”，具体金额来源未披露。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "报道将中国电信昆明“两亚”智算中心与规划中的呈贡国际数据枢纽描述为面向东南亚的“双核驱动”格局，呈贡国际数据枢纽目前处于下一步计划投资阶段。作为行业背景，报道同时提及截至9月底全国智能算力规模达2592EFLOPS、同比增长146%，已建成54个万卡智算设施。"
+        }
+      ],
+      "summary": "据经济参考报报道，中国电信和中国移动正在云南昆明建设面向东南亚的智算枢纽。中国电信昆明“两亚”智算中心已投入运行，并计划下一步投资数十亿元建设呈贡国际数据枢纽，形成“双核驱动”格局；中国移动云南公司已建成千卡级智算集群并投产机架1.2万架，预计到2027年整体智算规模突破3000PFLOPS。"
+    },
+    {
+      "title": "中国电信披露一体化算力网布局：16个百兆瓦AIDC园区，电费每降0.01元可省超10亿元",
+      "original_title": "中国电信云网发展部（国际部）总经理潘天舒：电费每下降0.01元可节约成本超10亿元",
+      "image_url": "https://n.sinaimg.cn/spider20261204/100/w550h350/20261204/1886-9554031543ab341e84b9662964728768.png",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkayizp2526066.shtml",
+      "briefing": "operator",
+      "source": "运营商财经网",
+      "published_at": "2026-12-04T17:33:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633095+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "中国电信",
+        "一体化算力网",
+        "AIDC",
+        "算电协同",
+        "电费成本"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "12月4日，在2026数智科技生态大会·云网新生态合作论坛上，中国电信云网发展部（国际部）总经理潘天舒发表主题演讲，介绍中国电信新一代通信网与一体化算力网“两张网”建设思路。在一体化算力网方面，其披露已布局16个百兆瓦AIDC园区，并有200兆瓦以上超大单体在建；同时给出AIDC用电成本与增长数据：电费成本占AIDC运营成本70%以上，电费每下降0.01元可节约成本超10亿元，“十五五”期间AIDC用电量年均复合增速超30%，2030年用电量较2025年接近翻两番。以上均为该高管在论坛演讲中的表述。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "一体化算力网围绕算力集群布局、算电协同、算网协同等七个方向展开；新一代通信网按“432”布局推进。AIDC运营相关数据：已布局16个百兆瓦AIDC园区；在建200兆瓦以上超大单体；电费成本占AIDC运营成本70%以上；电费每下降0.01元可节约成本超10亿元；“十五五”期间AIDC用电量年均复合增速超30%；2030年用电量较2025年接近翻两番。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "该信息来自2026数智科技生态大会·云网新生态合作论坛上运营商高管的公开演讲，属于战略思路与运营数据的披露，并非正式公告或招标文件，来源未提供具体项目清单、园区地点及投产时间表等更多细节。"
+        }
+      ],
+      "summary": "12月4日，在2026数智科技生态大会·云网新生态合作论坛上，中国电信云网发展部（国际部）总经理潘天舒发表主题演讲，介绍中国电信新一代通信网与一体化算力网“两张网”建设思路。在一体化算力网方面，其披露已布局16个百兆瓦AIDC园区，并有200兆瓦以上超大单体在建；同时给出AIDC用电成本与增长数据：电费成本占AIDC运营成本70%以上，电费每下降0.01元可节约成本超10亿元，“十五五”期间AIDC用电量年均复合增速超30%，2030年用电量较2025年接近翻两番。以上均为该高管在论坛演讲中的表述。"
+    },
+    {
+      "title": "AWS re:Invent 2026：围绕 AI Agent 重构整个云技术栈",
+      "original_title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "image_url": "https://imgslim.geekpark.net/uploads/image/file/2a/b3/2ab36c3ef48a64f39dcd9c4104a43426.png",
+      "url": "http://www.geekpark.net/news/374937",
+      "briefing": "ai",
+      "source": "极客公园",
+      "published_at": "2026-12-05T08:44:58+00:00",
+      "fetched_at": "2026-12-05T23:33:01.440775+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "AWS",
+        "Amazon",
+        "Kiro Crew",
+        "re:Invent",
+        "Agent infrastructure"
+      ],
+      "score": 7.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "2026 年 12 月，亚马逊云科技在 re:Invent 大会上宣布围绕 AI Agent 重构其整个云技术栈，覆盖软件开发工具、数据库与数据分析、模型推理与计算芯片、安全治理以及企业软件采购流程。大会期间推出多款具体产品，包括面向开发者智能体协作的 Kiro Crew、面向软件工程的新模型 Amazon Ergo，以及专为 Agent 身份管理设计的 IAM for agents。"
+        },
+        {
+          "title": "关键发布与数据",
+          "content": "软件开发方面，Kiro Crew 提供持久化开发工作空间，可调度拥有独立记忆与会话的机器人集群；其团队版 Shared Kiro Crew 支持成员共享记忆、技能与任务。Project C2（Project Code Confidence）将 Agentic AI 与自动化推理结合，已在 22 个开源项目中报告发现超过 800 个 Bug。开源框架 Strands harness 公布的六项基准测试显示，相同模型条件下 Token 开销比其他流行 Harness 低 28%。Amplify 整合应用托管、数据库与身份认证，现场演示不到一分钟完成应用上线。\n\n数据架构方面，Aurora PostgreSQL 推出 Database Branching，支持从生产库创建隔离分支；Aurora 数据组可在单集群管理超过 1000 个数据组，每个数据组拥有独立加密密钥。Aurora PostgreSQL 与 S3 Tables 集成可将业务数据持续复制为 Apache Iceberg 表。基于今年 8 月收购 DuckLabs 团队后的整合，推出 Amazon Athena powered by DuckDB，官方测试显示相比 Athena Engine 3 查询速度最高提升 2 倍、大型数据集查询成本最高降低 50%。Amazon Context 以 Glue Data Catalog 为基础构建企业业务上下文图谱。\n\n计算与模型方面，Amazon Ergo 是一款 1.1T 开放权重推理模型，官方实测标准推理速度超过每秒 400 个输出 Token，Bedrock 定价为每百万输入 Token 1 美元、每百万输出 Token 3 美元。配合新推出的 Trainium3SR 芯片（采用 Prefill 与 Decode 分离设计），Ergo Turbo 生成速度最高达每秒 2200 个 Token。Amazon Bedrock Gateway 与 Smart Routing 按任务复杂度自动选模型，早期测试显示 Smart Routing 相比始终使用最强模型推理成本最高降低 50%。硬件方面推出 Graviton5 实例、Nitro v7、基于 NVIDIA Vera Rubin 架构的 EC2 P7-VeraRubin UltraServers 与 P7-Rubin 实例；下一代 Trainium4 目标为 Trainium3 的 10 倍计算能力、5 倍内存带宽和 2 倍内存容量，预计 2027 年下半年推出。\n\n安全方面，IAM for agents 让每个 Agent 或工作负载拥有独立可验证身份，通过短期凭证和 CloudTrail 追踪操作。Amazon Greenlight 预览版利用自动化推理将企业政策转化为可执行规则，在 Agent 之外对每次工具调用做确定性检查。Amazon Assurance 可将合规证据映射到 15 种以上监管框架和 4000 多项控制要求，原生支持扫描 600 多种资源类型。\n\n商业流程方面，Amazon Bedrock AgentCore payments 支持 Agent 通过 x402 支付协议按请求购买软件、API 与数据，费用计入客户现有 AWS 账单；购物智能体可接入 Stripe、PayPal、Amazon Pay，卡信息不经过 Agent。Marketplace 的 agent mode 允许企业用自然语言描述业务目标，由 Agent 推荐并处理采购，最终购买仍需人工确认。亚马逊云科技数据显示，从 agent 模式开始的买家购买可能性比从传统搜索开始的买家高 25%。"
+        },
+        {
+          "title": "背景",
+          "content": "2006 年，亚马逊云科技推出 Amazon S3，随后 Amazon EC2 上线，将存储与计算从企业自建数据中心抽离为可通过 API 调用的基础设施，开启云服务时代。2026 年的 re:Invent 被定位为对这一范式的再次调整：过去 20 年围绕人类开发者和软件用户建立的技术体系，其主语正在变为 Agent。文章同时指出，部分数据（如个人代码产出量）来自亚马逊云科技高管的个人回忆与现场陈述，属于个案描述而非系统性统计。"
+        }
+      ],
+      "summary": "2026 年 12 月，亚马逊云科技在 re:Invent 大会上宣布围绕 AI Agent 重构其整个云技术栈，覆盖软件开发工具、数据库与数据分析、模型推理与计算芯片、安全治理以及企业软件采购流程。大会期间推出多款具体产品，包括面向开发者智能体协作的 Kiro Crew、面向软件工程的新模型 Amazon Ergo，以及专为 Agent 身份管理设计的 IAM for agents。"
+    },
+    {
+      "title": "豆包工作「AI 同事」开放给全部飞书企业客户",
+      "original_title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "image_url": "https://imgslim.geekpark.net/uploads/image/file/0b/8f/0b8f2a0927a94103a13af44b80aec4d5.png",
+      "url": "http://www.geekpark.net/news/374935",
+      "briefing": "ai",
+      "source": "极客公园",
+      "published_at": "2026-12-05T08:38:28+00:00",
+      "fetched_at": "2026-12-05T23:33:19.342507+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "ByteDance",
+        "Doubao",
+        "Feishu",
+        "enterprise AI agent",
+        "team agent"
+      ],
+      "score": 7.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "12 月 3 日，字节跳动旗下豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。该功能于 9 月 15 日以「豆包工作伙伴」之名小范围发布，过去两个多月有千余家企业试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。据极客公园报道，这是国内首个拥有独立身份的团队智能体，此前 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent。"
+        },
+        {
+          "title": "产品形态与关键数据",
+          "content": "AI 同事与个人助理类 bot 的区别在于它拥有独立员工身份：创建需企业管理员在飞书后台开通权限，再由使用者划定归属部门、直属上级，入职后直接进入飞书通讯录，可被拉入各聊天群，按其负责的工作单独授权可看的文档、可进的群和可改的表，不借用任何同事的个人账号。\n\n权限与安全方面：权限沿用公司原有体系，可按经办员工本人权限执行或走统一服务账号，由企业自定；管理员可按成员和部门划定协作范围，范围外的人搜不到它；敏感群可设为私有，消息不会被带到别的群；改动系统、进外部群等关键操作须人工确认；所有动作留痕、可审计。经授权后它既能接入只在内网运行的自研系统，也能操作需在电脑上运行的业务软件。\n\n企业案例中的数据：猛士汽车把各品类审核规则做成技能包供 AI 同事调用，用于汽车零件量产前的 PPAP 质量审核，已在 3 个车型项目、40 位工程师的日常工作中运行，单份文件审核不超过 5 分钟，问题送达时间从半天缩到 30 分钟以内，一年省下上千小时重复劳动。认养一头牛在供应链安排 4 位 AI 同事分段值守（奶源余缺、产线进度、调拨发运、履约核实），连续运行 4 个月，奶源余缺测算从每天 4 小时缩到 30 分钟，失衡预警提前 48 小时，78% 的重复性系统下单由 AI 接手。锦泓时装旗下 TEENIE WEENIE 按数据权限拆成后台 Tracy 与前台 Eliza 两个 AI 同事，从 2 家门店试跑到铺进 77 家门店只用一个月。智己汽车把一个负责项目管理的 AI 同事拉进与智驾合作伙伴的联合评审会和项目群，双方数据各留各家，评审返工少了约 30%，单个议题材料整理从半小时压到 5 分钟。"
+        },
+        {
+          "title": "背景",
+          "content": "文章提出的出发点是：过去两年企业给员工配上个人 AI 工具后，单个员工效率提升但团队整体产出未相应变快，因为时间消耗在跨群沟通、对口径、等交接上，团队 context 利用率没有根本提升。AI 同事试图解决的是岗位之间的「信息摩擦」。文章同时指出，进入聊天工具只是第一步，理解讨论背后的业务仍需连接承载文档、代码、工单的其他系统；飞书的优势在于群聊、会议、文档、多维表格和业务流程已彼此相连，相关 context 持续沉淀在同一平台。"
+        }
+      ],
+      "summary": "12 月 3 日，字节跳动旗下豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。该功能于 9 月 15 日以「豆包工作伙伴」之名小范围发布，过去两个多月有千余家企业试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。据极客公园报道，这是国内首个拥有独立身份的团队智能体，此前 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent。"
+    },
+    {
+      "title": "Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用",
+      "original_title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "image_url": "https://static001.infoq.cn/resource/image/80/da/80f84cb9db9408ca07e43cc5575c5bda.jpg",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "briefing": "ai",
+      "source": "InfoQ 中文",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "fetched_at": "2026-12-05T23:33:27.636389+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Anthropic",
+        "Claude Code",
+        "Code Mode",
+        "JavaScript tool orchestration",
+        "AI coding agent"
+      ],
+      "score": 7.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "Anthropic 为 Claude Code 推出一项实验性功能“代码模式”（Code Mode）：模型不再逐个发起 Bash、Read 或 Edit 等工具调用，而是编写 JavaScript 脚本来驱动工具。该功能默认关闭，需 Claude Code v2.1.323 或更高版本，并通过环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 启用。Anthropic 警告该功能可能在任意版本更新中调整或移除，目前通过 /feedback 收集反馈。"
+        },
+        {
+          "title": "关键数据与产品变化",
+          "content": "运行方式：一个脚本可并行运行命令、把结果传给下一次调用，并只返回模型需要的输出；对话中仍显示每次工具调用和 diff，生成的代码保存在会话记录查看器中。超时限制：同步等待执行的代码最长 10 分钟；若以自动模式或权限绕过模式启动，可将任务放到后台运行，最长 2 小时，对话不会中断。\n\n权限模型：脚本内每次调用仍经过拒绝规则、询问规则和 PreToolUse 钩子校验；但在自动模式下，分类器在脚本运行前审查整个脚本而非每次调用，且看不到运行时计算出的值。一次 git push 可能以 cd 'app' && git push 的形式送入钩子，钩子需检查命令的每个部分；匹配 REPL 工具的钩子可从 tool_input.code 读取 JavaScript。项目设置无法启用代码模式，管理员可通过托管设置禁用。\n\n适用范围与限制：仅在原生交互式终端会话中运行，支持 Opus 5.5、Sonnet 5.5、Haiku 5.5 或 Fable 5.2，需 Claude 订阅或 Console 账号；不支持 -p 参数、Agent SDK、VS Code 面板、桌面端应用、Amazon Bedrock、网关及零数据保留组织；Agent 团队使用需 v2.1.326。Anthropic 建议用于跨多文件批量编辑、需过滤结果的搜索和多个相互独立的命令任务，但尚未公布相关 token 或延迟数据。"
+        },
+        {
+          "title": "实测反馈与相关背景",
+          "content": "用户 George（@bolyki）用代码模式与普通模式进行八次交互式 Sonnet 5.5 对比后称：每次运行结果相同，上下文减小 20% 至 25%；在较大任务上 token 用量减少 37%、成本降低 19%，但并不会更快；处理小型任务成本反而更高。\n\n智能体认证基础设施开发者 Ravi Madabhushi 反驳“该功能会让 MCP 过时”的说法，指出它在认证、授权和审计策略层没有实质变化，智能体仍发起同样的 MCP 调用、使用同样的认证令牌和上下文，真正变化的是进入模型窗口的上下文有多少、有多少可被丢弃。\n\n类似想法在 Anthropic 发布前已存在：Cloudflare 推出面向 MCP 的代码模式，把 MCP 工具转换成 TypeScript API，让模型在沙箱化 Worker 中针对该 API 编写代码；Anthropic 自己一篇关于用 MCP 执行代码的文章介绍过一个工作流 token 消耗从 150000 降至 2000，Claude API 也提供在远程代码执行容器中的可编程工具调用能力。区别在于，Claude Code 的代码模式是在开发者本地会话中运行脚本，作用于 Claude Code 的内置工具和权限体系。"
+        }
+      ],
+      "summary": "Anthropic 为 Claude Code 推出一项实验性功能“代码模式”（Code Mode）：模型不再逐个发起 Bash、Read 或 Edit 等工具调用，而是编写 JavaScript 脚本来驱动工具。该功能默认关闭，需 Claude Code v2.1.323 或更高版本，并通过环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 启用。Anthropic 警告该功能可能在任意版本更新中调整或移除，目前通过 /feedback 收集反馈。"
+    },
+    {
+      "title": "AWS发布Trainium3 SR与Ergo芯片，预训练仍采用英伟达GPU",
+      "original_title": "AWS发布Trainium3SR与Ergo，预训练仍采用英伟达GPU - 디지털투데이",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGREUXdHVFE0OXJpUTJFV3VDcW5GeVhQNU90YXNodmhUTDctdTlsQjM1bXRhcEhPVWdQa1lVazNydDZsQ1pBU2R1d1VZWmcxbHBkUkNySGhjUi0wZ1JaQ1JsSGc3ck9HZE96ZnpGQWtCd1gtcWRaLWFHTXUwX0RlbkV1eTdIQnZnNnlYSU5YeG1mZmZObzlZcVlfN2t0Y1E4TWhGR3Y2c2J0VlMtcDh1NUpEUkZrZw?oc=5",
+      "briefing": "ai",
+      "source": "디지털투데이",
+      "published_at": "2026-12-04T23:15:34+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033582+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "AWS",
+        "Trainium3",
+        "Ergo",
+        "NVIDIA",
+        "AI芯片"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据디지털투데이报道，AWS发布了Trainium3 SR与Ergo芯片，但在预训练阶段仍采用英伟达GPU。"
+        }
+      ],
+      "summary": "据디지털투데이报道，AWS发布了Trainium3 SR与Ergo芯片，但在预训练阶段仍采用英伟达GPU。"
+    },
+    {
+      "title": "Black Forest Labs 发布 FLUNG 8B 语言流模型",
+      "original_title": "Black Forest Labs Posts FLUNG 8B, a Language Flow Model - AI Weekly",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2NpUHg0bktmOE1WZkRqamFaSVlkbGFaOVBwNnB0TXhPaHVpRTdXcHhPdlJOclBfNUI5TWN5ejB0bHVFbG1WV3Z2VDFqcGFQejNsU3NkYUFZS0pUVXB0cWdfTEN6eTVmZFRyVktXYkdsN3ZPZnA4VnliM1Ezbl8wN3ZYenV3MzRN?oc=5",
+      "briefing": "ai",
+      "source": "AI Weekly",
+      "published_at": "2026-12-05T03:57:33+00:00",
+      "fetched_at": "2026-12-05T23:31:56.057515+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Black Forest Labs",
+        "FLUNG 8B",
+        "language model",
+        "flow model",
+        "model release"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据 AI Weekly 报道，Black Forest Labs 发布了 FLUNG 8B，一款参数量为 80 亿的语言流模型（language flow model）。除该标题信息外，来源未披露模型的技术细节、性能数据、可用方式或发布时间等具体内容。"
+        }
+      ],
+      "summary": "据 AI Weekly 报道，Black Forest Labs 发布了 FLUNG 8B，一款参数量为 80 亿的语言流模型（language flow model）。除该标题信息外，来源未披露模型的技术细节、性能数据、可用方式或发布时间等具体内容。"
+    },
+    {
+      "title": "中国电信高管章峻青披露面向2027年的AI终端入口行动规划",
+      "original_title": "如何抢AI终端入口？章峻青亮出中国电信2027行动表（附PPT） - Sohu",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjM2RUYxcHRsdlNvRDdxMm5fc1U3NG14cjVQT0tsS3B3ZTBLTFF0WUtiOWEwMkQyMmU3MTA5M05YNkR4YmFkRGVNZzV3YVNLRm10NGZ4MEZiMVhySVlleFdwdUxnU0JNdXNvZlZicjNOTDltUFdGWkI4emV3d2Z2VkdXSXc4cW93?oc=5",
+      "briefing": "operator",
+      "source": "Sohu",
+      "published_at": "2026-12-05T07:03:02+00:00",
+      "fetched_at": "2026-12-05T23:31:56.014413+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "AI终端",
+        "运营商战略",
+        "终端入口"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "据搜狐（Sohu）报道，中国电信高管章峻青公开了一份面向2027年的AI终端入口布局行动表，并配有PPT材料，显示中国电信在AI终端入口方面的战略部署。来源仅提供标题信息，未披露具体产品形态、时间节点、指标或合作细节，来源未提供更多细节。"
+        }
+      ],
+      "summary": "据搜狐（Sohu）报道，中国电信高管章峻青公开了一份面向2027年的AI终端入口布局行动表，并配有PPT材料，显示中国电信在AI终端入口方面的战略部署。来源仅提供标题信息，未披露具体产品形态、时间节点、指标或合作细节，来源未提供更多细节。"
+    },
+    {
+      "title": "中国电信在广州举办2026 AI终端合作论坛暨终端产业联盟第十七次会员大会",
+      "original_title": "2026中国电信AI终端合作论坛暨中国电信终端产业联盟第十七次会员大会在穗举办 - 中国电信集团有限公司",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3MHVDcGJOR2VaNzNERjlQMVZZZ1ozNm1FbHF0NUFXVDlQbVNIVWJkMC1OalhtSHZ2YWhrcVlwcjNCbFpuRlJaclNaRGE4Tkx0bWZCU0FsQ0lOdkhhTHloTXVQOUFwRGc?oc=5",
+      "briefing": "operator",
+      "source": "中国电信集团有限公司",
+      "published_at": "2026-12-05T03:57:46+00:00",
+      "fetched_at": "2026-12-05T23:31:55.910269+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "AI终端",
+        "终端产业联盟",
+        "合作论坛",
+        "运营商生态"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "中国电信集团有限公司发布消息，2026中国电信AI终端合作论坛暨中国电信终端产业联盟第十七次会员大会在广州举办。该活动为中国电信面向AI终端领域的合作论坛，同时召开其终端产业联盟第十七次会员大会。来源仅提供活动名称、主办方与举办地，未披露具体产品、合作方、议程或成果细节，来源未提供更多细节。"
+        }
+      ],
+      "summary": "中国电信集团有限公司发布消息，2026中国电信AI终端合作论坛暨中国电信终端产业联盟第十七次会员大会在广州举办。该活动为中国电信面向AI终端领域的合作论坛，同时召开其终端产业联盟第十七次会员大会。来源仅提供活动名称、主办方与举办地，未披露具体产品、合作方、议程或成果细节，来源未提供更多细节。"
+    },
+    {
+      "title": "联通数智与智谱华章签署战略合作协议，围绕算力底座与大模型协同融通",
+      "original_title": "联通数智与智谱华章达成战略合作",
+      "image_url": "https://n.sinaimg.cn/sinakd20261202s/36/w1148h488/20261202/9ebc-d165fe2671ec9dc29c0d4b02029bce07.jpg",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkauhku6751781.shtml",
+      "briefing": "operator",
+      "source": "人民邮电报",
+      "published_at": "2026-12-02T22:53:30+08:00",
+      "fetched_at": "2026-12-05T23:31:55.632941+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国联通",
+        "智谱华章",
+        "战略合作",
+        "算力底座",
+        "大模型MaaS"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月1日下午，联通数据智能有限公司（联通数智）与北京智谱华章科技股份有限公司在“国芯、国模、国用”产业协同发展论坛上签署战略合作协议。双方将围绕算力底座与大模型的协同融通开展合作：联通数智依托自主算力集群提供算力供给、MaaS一站式交付与模型适配镜像打造能力；智谱华章提供GLM系列大模型的研发、推理优化与资源调度能力。双方共同推进模型精度适配、性能调优与算力智能调度，目标打造高效稳定、安全可控、普惠易用的大模型服务。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "合作分工方面，联通数智侧提供算力供给、MaaS一站式交付以及模型适配镜像打造能力；智谱华章侧提供GLM系列大模型的研发、推理优化与资源调度能力。双方协同方向包括模型精度适配、性能调优与算力智能调度。\n\n据联通数智介绍，其自研元景Uni-Infer推理框架的首Token延迟较业界开源最优基准下降60%以上，吞吐提升2倍以上，Token运营成本降低50%。上述指标为联通数智自述数据，来源未提供第三方验证信息。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "签约于12月1日下午在北京举行的“国芯、国模、国用”产业协同发展论坛上进行，签约主体为联通数据智能有限公司与北京智谱华章科技股份有限公司。来源未披露合作金额、具体落地项目、时间表或客户对象等更多信息。"
+        }
+      ],
+      "summary": "12月1日下午，联通数据智能有限公司（联通数智）与北京智谱华章科技股份有限公司在“国芯、国模、国用”产业协同发展论坛上签署战略合作协议。双方将围绕算力底座与大模型的协同融通开展合作：联通数智依托自主算力集群提供算力供给、MaaS一站式交付与模型适配镜像打造能力；智谱华章提供GLM系列大模型的研发、推理优化与资源调度能力。双方共同推进模型精度适配、性能调优与算力智能调度，目标打造高效稳定、安全可控、普惠易用的大模型服务。"
+    },
+    {
+      "title": "中国电信天翼视联：平台终端规模超1亿，日数据量120PB，加快AI原生重构",
+      "original_title": "中国电信天翼视联董事长胡伟良： 平台上终端规模已超1亿",
+      "image_url": "https://n.sinaimg.cn/spider20261203/57/w548h309/20261203/4013-3ffbd039172473541f4abe013e3e2e6e.png",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkavyum0154773.shtml",
+      "briefing": "operator",
+      "source": "运营商财经网",
+      "published_at": "2026-12-03T16:29:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.632964+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "China Telecom",
+        "Tianyi Video Network",
+        "AI-native platform",
+        "video network",
+        "terminal scale"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月3日下午，2026数智科技生态大会“AI+视联网生态合作论坛”在广州举行，中国电信天翼视联董事长胡伟良在演讲中披露，公司坚持“一张网、一朵云、一个平台”，今年6月单一平台终端规模已超过1亿，每天产生数据量120PB。公司正加快AI原生重构，把AI从应用层附加项下沉为平台层原生底座，形成平台加应用加能力加软件一体化的AI原生平台。胡伟良表示，视联网正迈入智能化运营新阶段。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "在平台能力方面，天翼视联通过AI原生重构，将AI能力下沉至平台层作为原生底座，构建“平台+应用+能力+软件”一体化的AI原生平台。在运营规模上，单一平台终端规模于今年6月超过1亿，每天产生数据量120PB。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "在研发布局上，天翼视联在杭州挂牌成立视觉治安实验室，并建设国内首个视频安全终端攻防靶场；同时聘请张文军院士为首席战略科学家并建立院士工作站，推动视联网从工程应用走向基础研究。"
+        }
+      ],
+      "summary": "12月3日下午，2026数智科技生态大会“AI+视联网生态合作论坛”在广州举行，中国电信天翼视联董事长胡伟良在演讲中披露，公司坚持“一张网、一朵云、一个平台”，今年6月单一平台终端规模已超过1亿，每天产生数据量120PB。公司正加快AI原生重构，把AI从应用层附加项下沉为平台层原生底座，形成平台加应用加能力加软件一体化的AI原生平台。胡伟良表示，视联网正迈入智能化运营新阶段。"
+    },
+    {
+      "title": "中国电信提出“智感 智连 智信”三位一体6G+AI终端布局",
+      "original_title": "“智感 智连 智信”三位一体：中国电信张婷详解6G+AI终端布局",
+      "image_url": null,
+      "url": "https://www.c114.com.cn/news/117/a1322106.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-03T17:59:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.632984+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "6G+AI终端",
+        "智感智连智信",
+        "终端技术研究所",
+        "数智科技生态大会"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月3日，在2026数智科技生态大会中国电信AI终端合作论坛上，中国电信研究院终端技术研究所副所长张婷介绍了6G+AI终端布局。中国电信认为AI与6G融合互促、双向赋能，形成“智感、智连、智信”三位一体总体布局。其中，智感已在5G网络先行先试，智连面向全域泛在连接，智信依托SIM和eSIM卡拓展硬件级智能体可信身份。下一步将深化七大能力技术创新，并构建端网云能力开放体系。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "三位一体布局的具体方向与已披露数据如下：\n\n- 智感：实现意图感知与按需服务，已在5G网络先行先试，直播业务质量评分提升75.1%，上行平均速率提升1.48倍。\n- 智连：打造天地一体、固移融合、多频协同的全域泛在连接。\n- 智信：依托SIM和eSIM卡拓展硬件级智能体可信身份，恶意指令识别率达97.86%。\n\n下一步将深化跨端智能体安全通信、意图驱动、QoE保障等七大能力技术创新，并构建端网云能力开放体系。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "上述内容为中国电信研究院在2026数智科技生态大会中国电信AI终端合作论坛上的介绍，属于技术方向与部分已验证场景的性能数据披露。智感相关指标来自5G网络的先行先试，6G+AI终端整体布局仍处于推进阶段，来源未提供具体商用时间表或合作方信息。"
+        }
+      ],
+      "summary": "12月3日，在2026数智科技生态大会中国电信AI终端合作论坛上，中国电信研究院终端技术研究所副所长张婷介绍了6G+AI终端布局。中国电信认为AI与6G融合互促、双向赋能，形成“智感、智连、智信”三位一体总体布局。其中，智感已在5G网络先行先试，智连面向全域泛在连接，智信依托SIM和eSIM卡拓展硬件级智能体可信身份。下一步将深化七大能力技术创新，并构建端网云能力开放体系。"
+    },
+    {
+      "title": "中国电信全渠道运营中心总经理张伟：触点为先，智改全渠",
+      "original_title": "中国电信全渠道运营中心总经理张伟：触点为先，智改全渠",
+      "image_url": "https://n.sinaimg.cn/spider20261203/59/w550h309/20261203/b1a5-7d1919a56551b56038ea1bf34d2a72b0.png",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkawfaa8973965.shtml",
+      "briefing": "operator",
+      "source": "运营商财经网",
+      "published_at": "2026-12-03T18:35:00+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633002+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国电信",
+        "AI渠道",
+        "智能体",
+        "Token经营",
+        "全渠道运营"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "12月3日下午，中国电信2026数智科技生态大会AI+渠道新生态合作论坛召开，中国电信全渠道运营中心总经理张伟发表演讲，介绍渠道“三化升级”一年来的推进成果，并发布AI+渠道新战略方向。据演讲内容，自有渠道连锁化、社会渠道生态化、线上渠道智慧化持续推进，其中厂商专业店达2.5万家，线上智能体月服务用户超亿次。面向下一步，中国电信提出重塑线上APP全场景数智服务、升级线下全业务数字门店、建强“电信到家”OAO能力、打造AI原生渠道，并在AI产品上打通转化新链路、推动Token经营、开展“AI翼站”启航计划。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "渠道“三化升级”成果：自有渠道连锁化；社会渠道生态化，厂商专业店达2.5万家；线上渠道智慧化，智能体月服务用户超亿次。\n\nAI+渠道新战略方向：\n- 线上：重塑APP全场景数智服务。\n- 线下：升级全业务数字门店。\n- 上门服务：建强“电信到家”OAO能力。\n- AI原生渠道：建立GEO运营体系，开放Agent对Agent服务。\n- AI产品与经营：打通转化新链路，双轮驱动推动Token经营。\n- 社区触达：开展“AI翼站”启航计划，让AI走进社区、走进街巷。\n\n以上均为演讲中介绍的方向与口径，来源未提供具体落地时间表、投入规模或量化目标细节。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "该演讲在中国电信2026数智科技生态大会AI+渠道新生态合作论坛上发表，论坛面向渠道生态合作方。来源未提供具体合作签约、招标或成交信息。"
+        }
+      ],
+      "summary": "12月3日下午，中国电信2026数智科技生态大会AI+渠道新生态合作论坛召开，中国电信全渠道运营中心总经理张伟发表演讲，介绍渠道“三化升级”一年来的推进成果，并发布AI+渠道新战略方向。据演讲内容，自有渠道连锁化、社会渠道生态化、线上渠道智慧化持续推进，其中厂商专业店达2.5万家，线上智能体月服务用户超亿次。面向下一步，中国电信提出重塑线上APP全场景数智服务、升级线下全业务数字门店、建强“电信到家”OAO能力、打造AI原生渠道，并在AI产品上打通转化新链路、推动Token经营、开展“AI翼站”启航计划。"
+    },
+    {
+      "title": "国星宇航联合中国电信TeleAI完成智传网（AI Flow）首次在轨调用太空算力",
+      "original_title": "国星宇航联合中国电信人工智能研究院成功完成首次智传网(AI Flow)在轨调用太空算力",
+      "image_url": null,
+      "url": "https://field.10jqka.com.cn/20261202/c682471627.shtml",
+      "briefing": "operator",
+      "source": "智通财经",
+      "published_at": "2026-12-02T19:53:23+08:00",
+      "fetched_at": "2026-12-05T23:31:55.632898+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "satellite AI compute",
+        "China Telecom TeleAI",
+        "on-orbit inference",
+        "space-ground generative transmission",
+        "AI Flow"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "国星宇航发布公告称，与中国电信人工智能研究院（TeleAI）合作，在“星算”计划算力卫星上成功完成智传网（AI Flow）首次调用太空算力，实现“词元流”在轨解码重建，并通过卫星下行链路回传高清视频，是星地生成式智能传输的首次在轨验证。试验中，国星宇航提供“星算”算力卫星与星上算力资源，TeleAI提供智传网的生成式编码与解码模型。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "试验对1080P高清视频实现约40倍压缩比，即使在频宽不足100kbps的极端链路条件下仍可实现高清视频即时稳定传输。任务安全审核、任务上注、星上推理和结果下传均在一个轨道周期内完成。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "双方表示，未来将继续围绕星地生成式智能传输与在轨算力应用开展后续验证，推动“太空计算服务AI通信”在更多场景落地。来源未提供更多细节。"
+        }
+      ],
+      "summary": "国星宇航发布公告称，与中国电信人工智能研究院（TeleAI）合作，在“星算”计划算力卫星上成功完成智传网（AI Flow）首次调用太空算力，实现“词元流”在轨解码重建，并通过卫星下行链路回传高清视频，是星地生成式智能传输的首次在轨验证。试验中，国星宇航提供“星算”算力卫星与星上算力资源，TeleAI提供智传网的生成式编码与解码模型。"
+    },
+    {
+      "title": "中国电信柯瑞文：国产芯片训练国产模型，新一代国产算力加快成熟",
+      "original_title": "中国电信柯瑞文：“国芯训国模”，新一代国产算力加快成熟- 经济 - 中工网",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55ZktfZHB5V1RyLVBsZDlJc1RqVEtITzFiOHRET21LeW1tQTRKSFl2RHNFN3RiUWxQbnV2QmMwM2tMOHVJYkdxbWU5bGVFckZiNEowUHB4N1JSdngzU05r?oc=5",
+      "briefing": "operator",
+      "source": "中工网",
+      "published_at": "2026-12-05T02:34:00+00:00",
+      "fetched_at": "2026-12-05T23:31:56.014400+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "中国电信",
+        "国产算力",
+        "国芯训国模",
+        "AI算力基础设施",
+        "运营商"
+      ],
+      "score": 6.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "据中工网报道，中国电信董事长柯瑞文表示，正在推进“国芯训国模”，即使用国产芯片训练国产大模型，并称新一代国产算力正在加快成熟。该报道为标题及简短摘要，来源未提供更多细节，未披露具体算力规模、芯片型号、模型名称、部署进度或时间表。"
+        }
+      ],
+      "summary": "据中工网报道，中国电信董事长柯瑞文表示，正在推进“国芯训国模”，即使用国产芯片训练国产大模型，并称新一代国产算力正在加快成熟。该报道为标题及简短摘要，来源未提供更多细节，未披露具体算力规模、芯片型号、模型名称、部署进度或时间表。"
+    },
+    {
+      "title": "沐曦与中国电信合作推进国产算力底座落地",
+      "original_title": "从模型Day0适配到算力底座落地 沐曦携手中国电信打造国产算力新范式 - Sohu",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRHpWN2IyR2VsOWd5UURHdFFMSFZlaW5RQ25IaTFEa0t4Vk43WGRrOW5jN3B6bnFJd3cxYlQ4cFRXNTQ0aFhzUDNVem92OVBjNGRrbF83WlFzZklCbDlrdEFxMGVPdHBzNzQ2dXg3cjNkcnU1cEZ2OUhydGtwcVZfOWdJb3pwaXZh?oc=5",
+      "briefing": "operator",
+      "source": "Sohu",
+      "published_at": "2026-12-05T13:49:00+00:00",
+      "fetched_at": "2026-12-05T23:31:56.033415+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "中国电信",
+        "沐曦MetaX",
+        "国产GPU",
+        "AI算力基础设施",
+        "运营商算力底座"
+      ],
+      "score": 6.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "据搜狐报道，国产GPU厂商沐曦（MetaX）与中国电信合作，覆盖从模型Day0适配到算力底座落地的环节，双方称将共同打造国产算力新范式。该消息直接涉及运营商AI算力基础设施建设。来源仅提供标题，未给出合作的具体算力规模、部署范围、时间节点或商务条款等可核实细节，来源未提供更多细节。"
+        }
+      ],
+      "summary": "据搜狐报道，国产GPU厂商沐曦（MetaX）与中国电信合作，覆盖从模型Day0适配到算力底座落地的环节，双方称将共同打造国产算力新范式。该消息直接涉及运营商AI算力基础设施建设。来源仅提供标题，未给出合作的具体算力规模、部署范围、时间节点或商务条款等可核实细节，来源未提供更多细节。"
+    },
+    {
+      "title": "华为发布以Token为中心的AI WAN算力网方案",
+      "original_title": "共建算力网新底座，加速行业智能化",
+      "image_url": null,
+      "url": "https://field.10jqka.com.cn/20261204/c682572209.shtml",
+      "briefing": "operator",
+      "source": "同花顺财经",
+      "published_at": "2026-12-04T21:41:28+08:00",
+      "fetched_at": "2026-12-05T23:31:55.633143+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "AI compute network",
+        "AIDC",
+        "Huawei",
+        "Token-centric networking",
+        "edge-cloud collaboration"
+      ],
+      "score": 6.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "12月4日，在2026数智科技生态大会云网新生态合作论坛上，华为数据通信产品线副总裁蔡骏介绍了华为AI WAN方案，定位为打造以Token为中心的算力网。方案涵盖数据中心网络（DCN）扩容、\"区域-枢纽-边缘\"三级AIDC布局以及边云协同部署，面向跨数据中心算力运载与资源利用率提升。该内容为厂商在云网生态论坛上的产品介绍，来源未提及具体运营商的采购、招标或落地项目。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "据华为在论坛上的介绍，AI WAN方案的关键指标包括：DCN组网规模提升4倍，算卡规模从32K卡提升至128K卡，Token生产效率提升15%-20%；通过\"区域-枢纽-边缘\"三级AIDC布局实现跨数据中心Token无损运载，拉远算力效率大于95%；结合边云协同模型分层部署和云端MaaS多租户共享服务，实现企业敏感数据不出域，资源利用率提升3倍以上。以上数据均为华为方面的表述。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "该方案于2026年12月4日在2026数智科技生态大会云网新生态合作论坛上发布，属于厂商技术方案介绍。来源未提供具体部署对象、落地时间表或运营商合作细节。"
+        }
+      ],
+      "summary": "12月4日，在2026数智科技生态大会云网新生态合作论坛上，华为数据通信产品线副总裁蔡骏介绍了华为AI WAN方案，定位为打造以Token为中心的算力网。方案涵盖数据中心网络（DCN）扩容、\"区域-枢纽-边缘\"三级AIDC布局以及边云协同部署，面向跨数据中心算力运载与资源利用率提升。该内容为厂商在云网生态论坛上的产品介绍，来源未提及具体运营商的采购、招标或落地项目。"
+    },
+    {
+      "title": "BerriAI 发布 LiteLLM v1.114.0-dev.2 开发版",
+      "original_title": "BerriAI/litellm released v1.114.0-dev.2",
+      "image_url": "https://opengraph.githubassets.com/b9755e0a75cd6b4ae457907c629649e8a1d52e269782c6798e6aee3791da3638/BerriAI/litellm/releases/tag/v1.114.0-dev.2",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.2",
+      "briefing": "ai",
+      "source": "BerriAI/litellm",
+      "published_at": "2026-12-05T20:32:59+00:00",
+      "fetched_at": "2026-12-05T23:31:56.105135+00:00",
+      "category": "模型路由与 AI 网关",
+      "tags": [
+        "LLM gateway",
+        "model routing",
+        "cost tracking",
+        "provider integration",
+        "open source release"
+      ],
+      "score": 6.0,
+      "material_status": "source_content",
+      "sections": [
+        {
+          "title": "事件概览",
+          "content": "BerriAI 于 2026 年 12 月 5 日发布开源 LLM 网关 LiteLLM 的 v1.114.0-dev.2 版本，这是一个开发预发布版本（dev build），由 litellm-release[bot] 通过 GitHub Releases 发布。该版本包含大量修复与功能更新，主要涉及成本映射（cost-map）定价修正、多家供应商适配修复（Bedrock、Moonshot、Azure、Vertex AI 等）、直通路由鉴权加固，以及基于 Okta 的代理（agent）身份认证能力。发布说明同时提供了 Docker 镜像签名验证命令，完整变更对比为 v1.114.0-dev.1 至 v1.114.0-dev.2。"
+        },
+        {
+          "title": "路由与能力",
+          "content": "成本与计费方面：cost-map 将 gpt-sol-latest 和 gpt-astra-latest 指向 GPT-6.2；补充 Databricks 13 行优先费率、Grok 促销价与长上下文费率，并加入 databricks-claude-sonnet-4-5 退役日期；将 Baseten GLM-5.4 缓存输入价设为每百万 0.18 美元；为 runwayml/kling_4 增加 4K 费率；gemini-omni-1.1-flash 视频输出按 Omni 1.2 费率计价；新增 Fal Unlimited SVG 与 Kandinsky SR 2.0 按计费单位的价目行。计费逻辑上，修复了当调用由另一供应商 API 服务时按部署自定义价格计费的问题，并支持视频生成按 litellm_params 中自定义价格计费。\n\n供应商适配方面：Bedrock 侧将存储的 Responses get/cancel/delete 请求分发到 Bedrock Runtime 与 Mantle，并按 drop_params 丢弃或拒绝模型不支持的 service_tier 值；Moonshot 侧为 Kimi K3 发送其可接受的 tool_choice；Azure 侧在文件与微调调用中使用配置的 Entra ID 凭证；Vertex AI 侧修复 gemini-3.5-transcribe 文本输入 token 计费及 Gemini 批处理 json_schema anyOf 分支问题；新增 Lyceum 作为 OpenAI 兼容供应商，Cloudflare Workers AI 图像生成支持 /v1/images/generations，并新增 Seltz 搜索供应商。\n\n网关与鉴权方面：/fal_ai 直通路由现要求配置 allowed_passthrough_routes（破坏性变更）；代理登录 token 响应中声明用户角色；支持通过 budget scopes 为团队和成员设置按 AI 工具的预算，并强制执行组织、标签和项目上的 model_max_budget；Okta 侧新增为托管代理配置 issuer、在代理 API 中描述 Okta 应用绑定、以及将 Okta 客户端凭证解析为自主代理的能力。可观测性方面，OTel 指标读取器遵循 OTEL_METRIC_EXPORT_INTERVAL，并在 Langfuse OTel v2 观测中遵循消息脱敏与掩码标志。"
+        },
+        {
+          "title": "适用与限制",
+          "content": "该版本为 dev 预发布构建，非稳定版，发布说明未标注正式稳定版发布时间。其中 /fal_ai 直通路由的鉴权变更为破坏性变更（commit 标记为 fix(auth)!），升级前需确认已配置 allowed_passthrough_routes。来源为 GitHub 发布说明，未提供运营商采用情况、性能基准或生产部署数据。"
+        }
+      ],
+      "summary": "BerriAI 于 2026 年 12 月 5 日发布开源 LLM 网关 LiteLLM 的 v1.114.0-dev.2 版本，这是一个开发预发布版本（dev build），由 litellm-release[bot] 通过 GitHub Releases 发布。该版本包含大量修复与功能更新，主要涉及成本映射（cost-map）定价修正、多家供应商适配修复（Bedrock、Moonshot、Azure、Vertex AI 等）、直通路由鉴权加固，以及基于 Okta 的代理（agent）身份认证能力。发布说明同时提供了 Docker 镜像签名验证命令，完整变更对比为 v1.114.0-dev.1 至 v1.114.0-dev.2。"
+    },
+    {
+      "title": "LiteLLM 发布 v1.113.0-rc.2：调整 Gemini/Vertex AI 端点配置行为",
+      "original_title": "BerriAI/litellm released v1.113.0-rc.2",
+      "image_url": "https://opengraph.githubassets.com/a14395ae887b5e1afd4cde2fd7c8468e49f2f79967316bf3ea1fe71e644562a3/BerriAI/litellm/releases/tag/v1.113.0-rc.2",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.2",
+      "briefing": "ai",
+      "source": "BerriAI/litellm",
+      "published_at": "2026-12-05T00:44:00+00:00",
+      "fetched_at": "2026-12-05T23:31:56.105171+00:00",
+      "category": "模型路由与 AI 网关",
+      "tags": [
+        "LLM gateway",
+        "provider routing",
+        "LiteLLM",
+        "Vertex AI",
+        "Gemini"
+      ],
+      "score": 6.0,
+      "material_status": "source_content",
+      "sections": [
+        {
+          "title": "事件概览",
+          "content": "BerriAI 于 2026 年 12 月 5 日发布 LiteLLM v1.113.0-rc.2 候选版本。该版本仅包含 1 个 PR，针对 LLM proxy 中 Vertex AI 与 Gemini 的端点配置行为做出调整，涉及 `/v1beta/agents` 路径。发布方提供了 cosign 验证命令，可用于校验 `ghcr.io/berriai/litellm:v1.113.0-rc.2` 及 `docker.io/litellm/litellm` 镜像。"
+        },
+        {
+          "title": "路由与能力",
+          "content": "本版本对 Gemini/Vertex AI 端点配置的具体改动（PR #56319）：\n\n- 需要执行的操作：在 proxy 侧设置 `GEMINI_API_BASE`，而不是在 `/v1beta/agents` 的每个请求中单独传递 `api_base`。\n- 行为变更：当请求在 `litellm_params_template` 中设置 Gemini 端点时，`/v1beta/agents` 将返回 400。\n\n来源未提供更多细节。"
+        },
+        {
+          "title": "适用与限制",
+          "content": "该版本为候选版本（rc.2），相对 v1.113.0-rc.1 仅含上述一项技术改动，属于小幅调整，非重大版本更新。使用 `/v1beta/agents` 并通过 `litellm_params_template` 配置 Gemini 端点的部署需注意上述 400 行为变更，并按提示改用 `GEMINI_API_BASE`。"
+        }
+      ],
+      "summary": "BerriAI 于 2026 年 12 月 5 日发布 LiteLLM v1.113.0-rc.2 候选版本。该版本仅包含 1 个 PR，针对 LLM proxy 中 Vertex AI 与 Gemini 的端点配置行为做出调整，涉及 `/v1beta/agents` 路径。发布方提供了 cosign 验证命令，可用于校验 `ghcr.io/berriai/litellm:v1.113.0-rc.2` 及 `docker.io/litellm/litellm` 镜像。"
+    },
+    {
+      "title": "中兴通讯在2026数智科技生态大会展示全链路赋能中国电信Token经营",
+      "original_title": "中兴通讯亮相2026数智科技生态大会，全链路赋能中国电信Token经营 - 飞象网",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00ZVhsYVpmakFxNEZ1MFYxUnlDWkJTNjZOWmhySmFLcGZTN1RaYlRBVGlSVUhjdl9oeG03NVlrQkt2ZGhUMFVVdXg5QndGbFpNak5ZQzRlT3JzRUhyWUE?oc=5",
+      "briefing": "operator",
+      "source": "飞象网",
+      "published_at": "2026-12-05T05:46:51+00:00",
+      "fetched_at": "2026-12-05T23:31:56.014297+00:00",
+      "category": "运营商 Token 与模型服务",
+      "tags": [
+        "中国电信",
+        "Token经营",
+        "中兴通讯",
+        "数智科技生态大会",
+        "厂商赋能"
+      ],
+      "score": 6.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "业务动态",
+          "content": "据飞象网报道标题，中兴通讯在2026数智科技生态大会亮相，宣称以全链路方式赋能中国电信的Token经营。该信息目前仅有标题与简短摘要，来源未提供更多细节，涉及的具体产品形态、技术方案、计费口径或落地进度均无法核实。"
+        }
+      ],
+      "summary": "据飞象网报道标题，中兴通讯在2026数智科技生态大会亮相，宣称以全链路方式赋能中国电信的Token经营。该信息目前仅有标题与简短摘要，来源未提供更多细节，涉及的具体产品形态、技术方案、计费口径或落地进度均无法核实。"
+    }
+  ]
+}
