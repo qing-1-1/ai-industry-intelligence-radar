@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T07:50:46.376207+08:00",
+  "collected": 95,
+  "selected": 14,
+  "sources": [
+    {
+      "name": "NVIDIA Blog",
+      "method": "RSS",
+      "category": "AI 基础设施",
+      "enabled": true
+    },
+    {
+      "name": "AWS Machine Learning",
+      "method": "RSS",
+      "category": "云与推理",
+      "enabled": true
+    },
+    {
+      "name": "Google Cloud AI",
+      "method": "RSS",
+      "category": "云与 AI",
+      "enabled": true
+    },
+    {
+      "name": "vLLM Blog",
+      "method": "RSS",
+      "category": "推理",
+      "enabled": true
+    },
+    {
+      "name": "Portkey Blog",
+      "method": "RSS",
+      "category": "模型网关",
+      "enabled": true
+    },
+    {
+      "name": "量子位",
+      "method": "RSS",
+      "category": "AI 行业",
+      "enabled": true
+    },
+    {
+      "name": "极客公园",
+      "method": "RSS",
+      "category": "AI 行业",
+      "enabled": true
+    },
+    {
+      "name": "InfoQ 中文",
+      "method": "RSS",
+      "category": "国内技术媒体",
+      "enabled": true
+    },
+    {
+      "name": "NVIDIA CUDA 技术博客",
+      "method": "RSS",
+      "category": "海外 AI 算力技术",
+      "enabled": true
+    },
+    {
+      "name": "中国移动招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": false
+    },
+    {
+      "name": "中国电信招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": true
+    },
+    {
+      "name": "中国联通招采（第三方糖果梦聚合）",
+      "method": "RSS",
+      "category": "运营商采购公告·第三方聚合",
+      "enabled": true
+    },
+    {
+      "name": "少数派",
+      "method": "RSS",
+      "category": "国内科技媒体",
+      "enabled": true
+    },
+    {
+      "name": "中国电信股份有限公司最新更新（官方 RSS）",
+      "method": "RSS",
+      "category": "运营商官方动态",
+      "enabled": true
+    },
+    {
+      "name": "C114 通信网滚动新闻（RSSHub）",
+      "method": "RSS",
+      "category": "通信行业新闻·第三方转换",
+      "enabled": false
+    },
+    {
+      "name": "BerriAI/litellm",
+      "method": "GitHub Releases",
+      "category": "开源",
+      "enabled": true
+    },
+    {
+      "name": "vllm-project/vllm",
+      "method": "GitHub Releases",
+      "category": "开源",
+      "enabled": true
+    },
+    {
+      "name": "知乎热榜（官方 API）",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 澎湃",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 36氪",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "今日热榜 · 虎嗅",
+      "method": "热榜发现",
+      "category": "热榜",
+      "enabled": true
+    },
+    {
+      "name": "中国移动 Token 模型 API 服务",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "中国电信 TokenHub 模型 推理",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "中国联通 Token 大模型 服务",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 智算 算力租赁",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 AI 智能体 政企 云",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "运营商 AI 网关 多模型 路由",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "GPU 智算中心 招标 中标",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "工信部 运营商 人工智能 算力 政策",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinatelecom.com.cn 星辰 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinaunicom.com 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:chinamobileltd.com AI 算力 网络",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:36kr.com 运营商 算力 大模型",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:jiqizhixin.com 运营商 算力 模型",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "site:c114.com.cn 运营商 算力 人工智能",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "telecom AI model gateway inference cloud",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "AI 大模型 发布 推理 开源",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "AI model release open weights inference",
+      "method": "Google News 搜索发现",
+      "category": "综合",
+      "enabled": true
+    },
+    {
+      "name": "telecom \"artificial intelligence\"",
+      "method": "GDELT 搜索发现",
+      "category": "综合",
+      "enabled": true
+    }
+  ],
+  "failures": [
+    {
+      "source": "RSS Feeds",
+      "error": "Portkey Blog: HTTPStatusError: Client error '404 Not Found' for url 'https://portkey.ai/blog/rss/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; 极客公园: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.geekpark.net/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; 中国电信招采（第三方糖果梦聚合）: HTTPStatusError: Client error '404 Not Found' for url 'https://tgmeng.com/bidding/ctcc-sunshine/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; 中国联通招采（第三方糖果梦聚合）: HTTPStatusError: Client error '404 Not Found' for url 'https://tgmeng.com/bidding/cucc-cuecp/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+    },
+    {
+      "source": "GDELT",
+      "error": "articles: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.gdeltproject.org/api/v2/doc/doc?query=telecom+%22artificial+intelligence%22&mode=ArtList&format=json&maxrecords=250&sort=datedesc&startdatetime=20261218223149&enddatetime=20261219233149'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "知乎热榜（官方 API）",
+      "error": "知乎热榜（官方 API）: ValueError: Zhihu access secret is not configured"
+    }
+  ],
+  "items": [
+    {
+      "title": "谷歌发布Gemini Helium：面向高并发Agent任务的Flash级新模型",
+      "original_title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "image_url": null,
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "briefing": "ai",
+      "source": "量子位",
+      "published_at": "2026-12-19T00:38:55+00:00",
+      "fetched_at": "2026-12-19T23:31:57.999706+00:00",
+      "category": "其他 AI 行业新闻",
+      "tags": [
+        "Google",
+        "Gemini Helium",
+        "AI model release",
+        "token pricing",
+        "agent workflows"
+      ],
+      "score": 9.0,
+      "material_status": "article_extracted",
+      "sections": [
+        {
+          "title": "核心事件",
+          "content": "据量子位报道，谷歌于2026年12月19日发布新一代Flash级模型Gemini Helium，接棒一个多月前发布的Gemini 4 Hydrogen，主打高并发、低延迟与高性价比，定位为在Agent工作流中承接高频并行任务的轻量级模型，可作为大型模型（如报道中提及的Gemini Neon）统筹下的并行Subagent使用。开发者现已可通过Gemini API、Google AI Studio及Google Antigravity调用。"
+        },
+        {
+          "title": "关键数据",
+          "content": "Helium拥有100万Token上下文窗口，API定价为每百万输入Token 1.50美元、每百万输出Token 7.50美元，并恢复了minimal（最低）思考档位。谷歌称，默认思考档位下Helium智能水平追平上一代满血版，输出Token减少超过40%；编程成本在medium档位下预估降低20%～30%，xhigh档位下单轮编程速度最高翻倍。基准方面：Artificial Analysis智能指数从50分升至55分；Code Arena WebDev榜单上涨56分；SWE-sweep测试中（xhigh档位），mini-SWE框架得分从5.3%升至9.1%，Antigravity CLI配合并行Subagent从13.5%升至18.9%；GraphWalks 256K～1M长文本测试从58.5%升至86.8%；AA-Briefcase获1753 Elo（提升190分，总榜第四）；AutomationBench v1.5获52.0%；HLE-Diamond从58.8%升至64.7%；Agent's Last Exam从67.3%升至74.3%。Agent Arena Index中得分从1265升至1284，任务耗时中位数降43%，单任务成本中位数降17%；与部分更大规模竞品相比，单任务成本约为1.25美元对2.42美元。此外，谷歌称Helium擅自执行的操作较Hydrogen减少一半以上，重复读取文件次数减少54%，开发者取消或回滚AI修改的频率降低40%。"
+        },
+        {
+          "title": "背景",
+          "content": "谷歌将该模型定位于Agent时代的分工协作场景：由大模型负责整体规划协调，再将信息调研、文件检索、代码实现等高频任务分发给多个Helium并行处理，以降低算力与开发成本。报道还提到，谷歌针对「Agent执行纪律」做了优化，使模型在面对已有代码库时更倾向于精准修改目标代码，并在遇到未经验证的信息时主动向开发者确认。"
+        }
+      ],
+      "summary": "据量子位报道，谷歌于2026年12月19日发布新一代Flash级模型Gemini Helium，接棒一个多月前发布的Gemini 4 Hydrogen，主打高并发、低延迟与高性价比，定位为在Agent工作流中承接高频并行任务的轻量级模型，可作为大型模型（如报道中提及的Gemini Neon）统筹下的并行Subagent使用。开发者现已可通过Gemini API、Google AI Studio及Google Antigravity调用。"
+    },
+    {
+      "title": "中国移动公示2026-2027年新一代AI超节点（第二批）集采中标候选人：52160卡、七家升腾伙伴入围",
+      "original_title": "266亿元！第二批新一代AI超节点集采，河南昆仑等七家中标",
+      "image_url": "https://image.c114.com.cn/20261216/17973844415906.png",
+      "url": "https://www.c114.com.cn/4app/3542/a1322795.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-16T09:28:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526795+00:00",
+      "category": "政策、采购与招投标",
+      "tags": [
+        "China Mobile",
+        "AI supernode procurement",
+        "Huawei Ascend",
+        "52,160 cards",
+        "tender candidates"
+      ],
+      "score": 9.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "事件概览",
+          "content": "中国移动采购与招标网于12月15日发布2026年至2027年新一代人工智能超节点设备（第二批）集中采购项目中标候选人公示。该批采购规模为52160卡，河南昆仑技术有限公司等七家企业入围，七家候选人全部为华为升腾整机伙伴。目前项目处于中标候选人公示阶段，尚非最终中标结果。"
+        },
+        {
+          "title": "采购或政策要点",
+          "content": "七家中标候选人平均报价约266.47亿元，单卡均价约51.09万元。据C114按份额粗算，各家金额约为：河南昆仑约56.29亿元、华鲲振宇约46.76亿元、宝德计算机约41.97亿元、百信约37.45亿元、浙江华启约32.72亿元、长江计算约28.07亿元、神州鲲泰约23.30亿元。上述单家金额为媒体按份额估算，非官方公示的中标金额。"
+        },
+        {
+          "title": "时间与进展",
+          "content": "对比今年9月底完成的第一批集采（规模20480卡，投标报价115.99亿元至117.02亿元，平均单卡约57万元），第二批采购规模明显扩大，且单卡均价有所下降。当前项目仍为中标候选人公示阶段，最终中标结果以中国移动后续公告为准。"
+        }
+      ],
+      "summary": "中国移动采购与招标网于12月15日发布2026年至2027年新一代人工智能超节点设备（第二批）集中采购项目中标候选人公示。该批采购规模为52160卡，河南昆仑技术有限公司等七家企业入围，七家候选人全部为华为升腾整机伙伴。目前项目处于中标候选人公示阶段，尚非最终中标结果。"
+    },
+    {
+      "title": "中国联通长春人工智能算力产业园投运3000P，支撑2027年大冬会赛事云",
+      "original_title": "中国联通（长春）人工智能算力助力大冬会",
+      "image_url": "https://img3.chinadaily.com.cn/images/202612/16/6b21e9dde4b0e1427c742727.jpeg",
+      "url": "https://cn.chinadaily.com.cn/a/202612/16/WS6b21e9dde4b0e14252fd1ad8.html",
+      "briefing": "operator",
+      "source": "中国日报网",
+      "published_at": "2026-12-16T09:31:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526852+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "China Unicom",
+        "AI compute park",
+        "3000P capacity",
+        "2027 Winter Universiade",
+        "OTN event cloud"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "中国联通（长春）人工智能算力产业园一期已建成投运3000P智能算力。面向2027年长春第33届世界大学生冬季运动会，中国联通吉林省分公司以该园区为云端资源枢纽建设赛事云，承载赛事管理、成绩、信息发布、赛事支持等20余套系统。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "园区一期3000P智能算力可支撑多个千亿级参数大模型并行训练，终期规模将突破6000P，PUE低至1.249。赛事云网络方面，采用OTN硬隔离网络实现赛事专网一跳入算，支持400G入云传输和1ms时延圈，端到端时延降低30%至40%。来源未提供投资金额、定价或招标信息。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "该园区一期已建成投运，终期仍在扩容规划中。赛事云服务于2027年长春第33届世界大学生冬季运动会，由联通吉林省分公司负责建设，承载20余套赛事系统。"
+        }
+      ],
+      "summary": "中国联通（长春）人工智能算力产业园一期已建成投运3000P智能算力。面向2027年长春第33届世界大学生冬季运动会，中国联通吉林省分公司以该园区为云端资源枢纽建设赛事云，承载赛事管理、成绩、信息发布、赛事支持等20余套系统。"
+    },
+    {
+      "title": "第五届算力网络与数字经济论坛暨2026年“算力浦江”大会成功举办",
+      "original_title": "第五届算力网络与数字经济论坛暨2026年“算力浦江”大会成功举办",
+      "image_url": "https://image.c114.com.cn/20261218/17975840361883.jpg",
+      "url": "https://www.c114.com.cn/expo/13/a1322978.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-18T16:52:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.527035+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "算力网络",
+        "智算中心",
+        "上海",
+        "电信运营商",
+        "国家算力互联网"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [],
+      "summary": "Shanghai hosted the 5th Computing Network and Digital Economy Forum, releasing a 2026 computing infrastructure report with concrete capacity data and launching a national computing interconnection regional node with major telecom operators participating."
+    },
+    {
+      "title": "中国联通临港智算中心：跨域调度与异构适配落地进展",
+      "original_title": "国产算力聚势成链 跨域调度与异构适配打开应用空间",
+      "image_url": "https://epaper.stcn.com/pic/202612/19/bec56a32-8cb3-478e-b4fc-fa65cccf1e28.jpg",
+      "url": "https://www.stcn.com/article/detail/4388029.html",
+      "briefing": "operator",
+      "source": "证券时报",
+      "published_at": "2026-12-19T08:07:24+08:00",
+      "fetched_at": "2026-12-19T23:31:49.527128+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "China Unicom",
+        "AI compute network",
+        "compute scheduling",
+        "heterogeneous compute",
+        "medical AI"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "证券时报记者调研显示，中国联通上海临港国际数据港面向互联网、政府、医疗、教育、工业等客户提供算力服务，推理与训练业务并存。联通自研AINet算力智联网与“星罗”算力调度平台已投入应用，实现跨域分布式AI训练与万卡集群统一纳管；瑞金医院、商汤等已基于该中心及全国一体化算力网络落地医疗大模型和跨省算力调配等应用。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "据证券时报报道，临港国际数据港推理业务算力消耗约占七成、训练约占三成；园区年用电量约5亿度，二期投产后预计达10亿度；制冷动态调控可使暖通系统用电降低约8%至13%。\n\n联通自研AINet算力智联网据称可实现3000公里TB级数据分钟级无损传输，已落地300公里跨域分布式AI训练，等效算力保持在单集群的95%以上；自研“星罗”算力调度平台可对万卡集群统一纳管、按需分配，算力利用率可提升30%以上。\n\n应用侧，瑞金医院依托临港智算中心建设医疗人工智能算力底座，RuiPath病理大模型使用16张华为升腾910B算力卡，覆盖19种常见癌种和205项诊断任务，已接入超过100家医疗机构。商汤与联通合作依托全国一体化算力网络进行跨省算力调配，其全国纳管算力约6.8万P，预计年底日均Token服务量达到10万亿。以上数据均来自报道及企业方说法。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "上述信息来自媒体调研报道，非官方公告。报道反映东部算力产业正从单一硬件和资源供给向算力、网络、软件和应用协同延伸；商汤“预计年底日均Token服务量达到10万亿”为预期目标，尚非已实现数据。"
+        }
+      ],
+      "summary": "证券时报记者调研显示，中国联通上海临港国际数据港面向互联网、政府、医疗、教育、工业等客户提供算力服务，推理与训练业务并存。联通自研AINet算力智联网与“星罗”算力调度平台已投入应用，实现跨域分布式AI训练与万卡集群统一纳管；瑞金医院、商汤等已基于该中心及全国一体化算力网络落地医疗大模型和跨省算力调配等应用。"
+    },
+    {
+      "title": "中国电信星辰团队新一代国产万卡集群交付，2850亿参数模型基于升腾910C完成训练",
+      "original_title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
+      "image_url": "https://ytcjzk.com/img/og-default.png",
+      "url": "https://ytcjzk.com/article/12220",
+      "briefing": "operator",
+      "source": "经济观察报",
+      "published_at": "2026-12-19T14:38:07+08:00",
+      "fetched_at": "2026-12-19T23:31:49.527142+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "中国电信",
+        "华为昇腾910C",
+        "国产AI算力",
+        "万卡集群",
+        "大模型训练"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "据聚合媒体报道，国产大模型训练向国产算力迁移正在提速，其中中国电信星辰大模型团队将旗舰模型训练整体切换到国产算力和国产框架。报道称，该团队新一代国产万卡集群于2026年7月10日交付；其11月下旬开源的2850亿参数模型，使用8192张华为升腾910C算力卡和国产框架升思MindSpore完成训练。该报道为二手聚合来源，作者不明，部分数据来自第三方机构，未经官方一手发布确认。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "训练资源方面，报道给出的具体配置为8192张华为升腾910C算力卡、升思MindSpore框架，用于训练2850亿参数模型。集群运营指标方面，新一代国产万卡集群交付后不到一个月，集群整体使用效率从约60%提升至约95%，故障恢复时间从约3小时压缩到分钟级。报道还称，该团队2024年4月组建时一百余人攻关约两个月，才让集群实现连续24小时不间断运行。\n\n技术方案方面，星辰团队在万亿参数训练中引入DeepSeek提出的mHC结构后训练速度下降约一半，经联合攻关提出cmHC结构并开发融合算子；据团队相关论文，该融合算子将执行延迟最多降低44.8%。市场份额数据方面，报道援引IDC数据称，按出货量计算，英伟达在中国数据中心AI加速芯片市场的份额从2025年的约55%降至2026年上半年的34%，华为以28%居第二；该数据为第三方机构口径，未见原始报告佐证。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "报道给出的行业背景是：推理和后训练环节已较多迁移至国产算力，但万亿参数以上旗舰模型的预训练仍主要依赖英伟达算力卡。供给端方面，报道指出缺口主要集中在先进制程、HBM与先进封装，预计未来几年算力供需仍将非常紧张。以上为报道方说法，具体缺口规模与持续时间未提供量化数据。"
+        }
+      ],
+      "summary": "据聚合媒体报道，国产大模型训练向国产算力迁移正在提速，其中中国电信星辰大模型团队将旗舰模型训练整体切换到国产算力和国产框架。报道称，该团队新一代国产万卡集群于2026年7月10日交付；其11月下旬开源的2850亿参数模型，使用8192张华为升腾910C算力卡和国产框架升思MindSpore完成训练。该报道为二手聚合来源，作者不明，部分数据来自第三方机构，未经官方一手发布确认。"
+    },
+    {
+      "title": "中国移动12580焕新为个人智能助理，已进入内测",
+      "original_title": "12580“重生记”：一个18年老业务的前世今生与AI野心",
+      "image_url": "https://image.c114.com.cn/20261216/17974086167087.png",
+      "url": "https://www.c114.com.cn/news/16/a1322845.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-16T16:10:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526934+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "China Mobile",
+        "12580",
+        "AI assistant",
+        "Jiutian LLM",
+        "internal testing"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "中国移动宣布对“一按我帮您”综合信息服务平台（12580）实施焕新升级，计划推出12580个人智能助理，目前产品已进入内测验证阶段。在2026中国移动网络大会上，董事长陈忠岳提出依托通信网能力升级、加快“全球通”服务焕新，推出12580智能助理，让10亿多手机客户、3亿多家庭客户拥有随身智能助手。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "焕新后的12580依托中移九天自研智能体与安全可信大模型，定位为面向公众用户的通用个人智能体，主打“懂您所需、办您所托、随您所选”，核心变化是从“陪你聊天”升级为“替你办事”。产品率先将话费、账单、权益、投诉等高频通信事项整合为“通信代办”服务，实现助理代盯、代办、代跟进。产品采用与终端解耦的设计，可作为独立应用装入手机，也能嵌入智能耳机、AI眼镜等泛终端。目前已规划覆盖话费、流量、咪咕等中国移动特色服务，以及微信、支付宝、美团、高德、曹操出行等七十余款主流应用，实现一句话执行任务，并搭载隐私可控的云端记忆底座，支持跨设备保持上下文连贯。"
+        }
+      ],
+      "summary": "中国移动宣布对“一按我帮您”综合信息服务平台（12580）实施焕新升级，计划推出12580个人智能助理，目前产品已进入内测验证阶段。在2026中国移动网络大会上，董事长陈忠岳提出依托通信网能力升级、加快“全球通”服务焕新，推出12580智能助理，让10亿多手机客户、3亿多家庭客户拥有随身智能助手。"
+    },
+    {
+      "title": "联通元景秘书智能体升级2.0：从办公辅助扩展至城市治理，累计Token调用1400亿",
+      "original_title": "万家诉求，城市何以智答？联通元景秘书智能体向政务高价值Token迈进",
+      "image_url": null,
+      "url": "https://field.10jqka.com.cn/20261218/c683022082.shtml",
+      "briefing": "operator",
+      "source": "通信产业网",
+      "published_at": "2026-12-18T09:51:45+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526995+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国联通",
+        "元景秘书智能体",
+        "政务AI",
+        "Token计费",
+        "城市治理"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "据通信产业网报道，联通数智元景秘书智能体历时90天完成全面焕新并升级至2.0，服务场景从辅助办公扩展到城市治理。该智能体以千亿参数大模型为基础，叠加六个面向公文场景专项训练的小模型，目前已服务14个省、10个地市近15000名公务员。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "公文处理方面，该智能体具备公文穿透式分析能力，可撰写通知、请示、报告等15种公文，覆盖写作、审核、PPT生成等50多项技能；据来源披露，12000字报告可一分钟审完、效率提升近4倍，内容纠错、格式审查、合规审核综合准确率超过90%。系统运行在国产信创环境，公文数据不出域。\n\n焕新后覆盖20项办公场景，沉淀近40项专业Skill、500项通用Skill，政策库收录中央及地方文件近100万条。Token运营方面，定制化部署累计调用800亿（其中杭州市政务服务办公场景450亿），开放域累计调用600亿、日均Token40亿以上，合计1400亿。商业模式包括按Token运营计费与按使用效果计费两种方式。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "该智能体已在政务服务场景定制化部署，杭州市政务服务办公场景为披露的最大单一落地案例（Token调用450亿）。需注意，上述性能与规模数据来自行业媒体报道，未见运营商官方独立核验。"
+        }
+      ],
+      "summary": "据通信产业网报道，联通数智元景秘书智能体历时90天完成全面焕新并升级至2.0，服务场景从辅助办公扩展到城市治理。该智能体以千亿参数大模型为基础，叠加六个面向公文场景专项训练的小模型，目前已服务14个省、10个地市近15000名公务员。"
+    },
+    {
+      "title": "中国联通深圳分公司以双平台推进AI与工业互联网规模化落地",
+      "original_title": "以平台为入口，把能力摆上“货架” 中国联通深圳市分公司以双平台牵引AI与工业互联网规模化落地",
+      "image_url": "https://www.mscbsc.com/pic/329414.jpg",
+      "url": "https://www.mscbsc.com/info/Nw532kl/202612-gongyehulian",
+      "briefing": "operator",
+      "source": "移动通信网",
+      "published_at": "2026-12-18T17:51:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.527062+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "中国联通",
+        "深圳",
+        "AI中试基地",
+        "工业互联网",
+        "5G专网"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "据移动通信网报道，中国联通深圳市分公司以“平台化供给”运营两大平台：国家人工智能应用中试基地（消费领域移动终端方向）与粤港澳大湾区工业互联网公共技术服务平台，以此牵引AI与工业互联网的规模化落地。其中AI中试基地由中国联通承建、深莞共建，为全国唯一聚焦消费领域移动终端方向的国家级AI中试平台；工业互联网平台由深圳市政府投资、深圳国家高技术产业创新中心联合中国联通等共建，已入选工信部首批重点培育中试平台名单。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "AI中试基地搭建了算力、数据、模型、安全、AI工具链五大能力基座，以及芯片应用开发、国产OS适配、AI智能体、升腾生态适配、中试验证五大专业中心。据来源数据，基地已沉淀55个高质量数据集（总量超400TB）、形成28个场景模型，推动11类重点产品开展先导示范验证，覆盖AI手机、AI耳机、AI眼镜等26个榜单场景，并将终端智能化改造周期由数月压缩到1—2周。\n\n工业互联网平台部署了大湾区首张面向中试领域的5G独立专网，每年提供超500件（次）中试验证服务；来源称平台试运营以来已助力超200家企业完成数字化转型升级。两大平台依托联通5G专网、MEC边缘算力、格物工业互联网平台和万悟工业智能体打通数据与模型，形成“场景—应用—模型—数据”正向循环。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "该报道源自行业媒体移动通信网，所述平台能力、数据集规模及服务企业数量等数据均为报道口径，未见运营商官方发布进一步确认，具体合作企业名单与项目进展来源未提供更多细节。"
+        }
+      ],
+      "summary": "据移动通信网报道，中国联通深圳市分公司以“平台化供给”运营两大平台：国家人工智能应用中试基地（消费领域移动终端方向）与粤港澳大湾区工业互联网公共技术服务平台，以此牵引AI与工业互联网的规模化落地。其中AI中试基地由中国联通承建、深莞共建，为全国唯一聚焦消费领域移动终端方向的国家级AI中试平台；工业互联网平台由深圳市政府投资、深圳国家高技术产业创新中心联合中国联通等共建，已入选工信部首批重点培育中试平台名单。"
+    },
+    {
+      "title": "上海电信推进“AI CITY”建设：推出Token资费套餐，TokenHub累计调用超200万亿",
+      "original_title": "筑牢智能底座、释放Token价值：上海电信书写“AI CITY”上海样本",
+      "image_url": null,
+      "url": "https://www.c114.com.cn/other/241/a1322937.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-18T11:08:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.527009+00:00",
+      "category": "运营商 Token 与模型服务",
+      "tags": [
+        "Token资费套餐",
+        "TokenHub",
+        "大模型API",
+        "智算集群",
+        "上海电信"
+      ],
+      "score": 8.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "业务动态",
+          "content": "据C114报道，中国电信上海公司依托“智云上海”城市级云网平台推进“AI CITY”建设。在Token经营方面，上海电信于今年5月在国内运营商中率先推出Token资费套餐；中国电信星辰TokenHub已汇聚超140个大模型、服务客户超7万家、累计调用量超过200万亿Token。"
+        },
+        {
+          "title": "产品与计费",
+          "content": "上海电信今年5月推出的Token资费套餐通过标准API可调用30余款主流大模型。其智云上海AI STORE一站式AI服务门户2026年累计注册用户约15万，带动Token消耗数万亿。中国电信星辰TokenHub方面，已汇聚超140个大模型、服务客户超7万家、累计调用量超过200万亿Token。报道未披露套餐具体价格、档位或计费单价。"
+        },
+        {
+          "title": "适用范围",
+          "content": "算力底座方面，上海电信算力布局按“2+X+M”展开，以青浦云湖与临港智算双枢纽构成东西两翼，其中临港智算谷拥有全国首个单体国产万卡液冷智算集群，另有60个浅边缘机房与500多个深边缘节点覆盖园区、工厂和交通枢纽。城域网改用叶脊全互联架构后整体运力提升7倍；去年12月临港智算中心曾在3分钟内将104张算力卡上的三类推理任务转移至福建节点，本地负荷压降80%。上述内容均为C114报道口径，具体套餐条款以运营商官方信息为准。"
+        }
+      ],
+      "summary": "据C114报道，中国电信上海公司依托“智云上海”城市级云网平台推进“AI CITY”建设。在Token经营方面，上海电信于今年5月在国内运营商中率先推出Token资费套餐；中国电信星辰TokenHub已汇聚超140个大模型、服务客户超7万家、累计调用量超过200万亿Token。"
+    },
+    {
+      "title": "du推出数据中心品牌du Data Centres",
+      "original_title": "UAE telecoms operator du launches dedicated data centre brand",
+      "image_url": "https://images.thetechcapital.com/2026/12/du-CEO-Fahad-Al-Hassawi-960x560.webp",
+      "url": "https://thetechcapital.com/uae-telecoms-operator-du-launches-dedicated-data-centre-brand/",
+      "briefing": "operator",
+      "source": "The Tech Capital",
+      "published_at": "2026-12-16T21:09:00+00:00",
+      "fetched_at": "2026-12-19T23:31:49.526961+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "du",
+        "UAE",
+        "data centres",
+        "AI superclusters",
+        "liquid cooling"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "阿联酋运营商du在迪拜GITEX Global 2026上揭幕专属数据中心品牌du Data Centres，将其政府与企业业务下的数据中心运营整合为统一品牌。该品牌面向超大规模云服务商、政府实体和大型企业提供批发与零售服务，背靠阿联酋境内五座Tier III设施。来源未披露定价、容量或项目时间表。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "du Data Centres依托阿联酋境内五座Tier III设施，提供液冷AI超级集群，以及主权数据中心服务，使客户能够在本地治理下于境内存储和处理数据。服务对象包括超大规模云服务商、政府实体和大型企业，覆盖批发与零售市场。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "该品牌在迪拜举行的GITEX Global 2026上揭幕，整合du政府与企业业务下的数据中心运营。来源未提供设施具体选址、各设施上线时间、容量规模或招标信息。"
+        }
+      ],
+      "summary": "阿联酋运营商du在迪拜GITEX Global 2026上揭幕专属数据中心品牌du Data Centres，将其政府与企业业务下的数据中心运营整合为统一品牌。该品牌面向超大规模云服务商、政府实体和大型企业提供批发与零售服务，背靠阿联酋境内五座Tier III设施。来源未披露定价、容量或项目时间表。"
+    },
+    {
+      "title": "POWERGRID旗下PowerTel启用哈里亚纳邦14兆瓦商业数据中心",
+      "original_title": "POWERGRID builds India's largest govt-owned commercial data centre in Haryana; plans Chennai expansion",
+      "image_url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261218142329_powergrid.jpg?impolicy=website&width=770&height=431",
+      "url": "https://www.moneycontrol.com/news/india/powergrid-builds-india-s-largest-govt-owned-commercial-data-centre-in-haryana-plans-chennai-expansion-14107304.html",
+      "briefing": "operator",
+      "source": "Moneycontrol",
+      "published_at": "2026-12-18T20:12:00+05:30",
+      "fetched_at": "2026-12-19T23:31:49.527097+00:00",
+      "category": "运营商算力与智算",
+      "tags": [
+        "POWERGRID",
+        "PowerTel",
+        "data centre",
+        "GPU capacity",
+        "Haryana"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "算力动态",
+          "content": "印度国有企业POWERGRID通过其全资电信子公司PowerTel，在哈里亚纳邦马内萨尔启用一座14兆瓦数据中心，正式进入商业数据中心业务。该设施于12月18日由印度电力部长Manohar Lal揭幕。据印度电力部，该中心是印度最大的单体政府所有商业数据中心。"
+        },
+        {
+          "title": "资源与技术",
+          "content": "据来源，该数据中心投资约44亿卢比，占地约1.1英亩，初始配置250个机架，可扩展至1000个，单机架功率密度为8至22千瓦，通过Tier III认证，并配备冗余电力与制冷系统。\n\n中心内设主权云平台，该平台完全由中央公共部门企业所有，提供计算、存储、备份与安全服务，并具备支撑AI工作负载的GPU容量；来源未提供GPU数量、型号及具体AI服务细节。设施还配备七层安全防护，以及全天候网络运营中心和安全运营中心。"
+        },
+        {
+          "title": "部署及进展",
+          "content": "POWERGRID表示，将把数据中心业务扩展至金奈等印度主要数据中心枢纽。PowerTel此前已在金奈取得用于建设二区数据中心的土地。来源未提供金奈项目的投资额、容量或时间表。"
+        }
+      ],
+      "summary": "印度国有企业POWERGRID通过其全资电信子公司PowerTel，在哈里亚纳邦马内萨尔启用一座14兆瓦数据中心，正式进入商业数据中心业务。该设施于12月18日由印度电力部长Manohar Lal揭幕。据印度电力部，该中心是印度最大的单体政府所有商业数据中心。"
+    },
+    {
+      "title": "三家运营商省市公司推动AI应用常态化：消防预警、应急保障与运营提效",
+      "original_title": "从单点试验到日常运转：运营商AI应用的价值重心变了",
+      "image_url": null,
+      "url": "https://www.sohu.com/a/1116134610_128075",
+      "briefing": "operator",
+      "source": "通信世界",
+      "published_at": "2026-12-17T15:38:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526980+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "运营商AI",
+        "中国电信",
+        "中国移动",
+        "中国联通",
+        "智能体"
+      ],
+      "score": 7.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "据通信世界报道，中国电信陕西公司、中国移动湖北公司、中国联通青岛分公司分别在消防预警、应急通信保障、内部运营提效三大场景完成AI应用从试点验证到常态化运转的过渡。相关报道为行业媒体信息，非运营商官方发布。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "陕西电信\"AI+火情预警\"在不更换摄像头、不重新布线的前提下，于存量监控上叠加AI火情识别算法，实现明火、烟雾、异常光线的7×24小时解析，已覆盖陕西10个地市、接入近6000路视频监控；在渭南金堆城钼业厂区实现6秒识别火情、1分钟内人工复核、3分钟内安全员到场。\n\n湖北移动自主研发的\"恶劣天气及网络态势预警智能体\"正式上线，依托磐匠智能体平台自动关联气象预警与网络运行数据、生成督办信息并精准推送责任人；襄阳\"智天哨兵\"AI通信巡检单日覆盖超20平方公里，高温汛期当地通信退服率同比下降42%。\n\n青岛联通交付运营AI智能体上线以来，客户问题解决率提升17.9个百分点，30分钟客户联系率上升29.5%，工单平均处理周期缩短41%，积压率降至1%以下，并已将智能体方法迁移至资源管理、考核管理、装维管控、安全生产、工单预警五大专项。"
+        }
+      ],
+      "summary": "据通信世界报道，中国电信陕西公司、中国移动湖北公司、中国联通青岛分公司分别在消防预警、应急通信保障、内部运营提效三大场景完成AI应用从试点验证到常态化运转的过渡。相关报道为行业媒体信息，非运营商官方发布。"
+    },
+    {
+      "title": "德国电信：2027年AI与自动化预计节省11亿欧元",
+      "original_title": "德国电信：到2027年，AI与自动化将带来11亿欧元成本节省",
+      "image_url": null,
+      "url": "https://www.c114.com.cn/4app/3542/a1322829.html",
+      "briefing": "operator",
+      "source": "C114通信网",
+      "published_at": "2026-12-16T14:58:00+08:00",
+      "fetched_at": "2026-12-19T23:31:49.526904+00:00",
+      "category": "运营商 AI 产品与应用",
+      "tags": [
+        "Deutsche Telekom",
+        "carrier AI",
+        "autonomous network operations",
+        "AI agents",
+        "T-Mobile US"
+      ],
+      "score": 6.0,
+      "material_status": "search_excerpt",
+      "sections": [
+        {
+          "title": "产品动态",
+          "content": "德国电信举办人工智能投资者日活动，首席执行官Tim Höttges宣布，预计到2027年AI与自动化将为公司带来11亿欧元的总节省额，到2030年在美国以外市场产生超过10亿欧元的AI相关增量收入。公司同时披露其AI架构，包括供智能体发现数据的AI原生统一数据平台（UDP），以及可动态切换模型与厂商技术的分层AI栈。"
+        },
+        {
+          "title": "能力与场景",
+          "content": "德国电信披露了已实现的运营收益：MINDR Network自主可观测性与事件管理平台在一次VoLTE故障期间，无人工干预处理了20000多个警报中的绝大部分，仅剩48个未处理；只有当置信度低于96%时，系统才会请求人工批准修复。通过部署Agent与AI赋能的外呼，故障排查工单减少9万件，光纤装机开通问题减少30%。子公司T-Mobile US的IntentCX解决方案目前已处理三分之一的客户交互，推动今年自动解决问题的比例提升21%。"
+        },
+        {
+          "title": "落地与合作",
+          "content": "上述数据来自德国电信自身披露，其中11亿欧元为到2027年的总节省额目标，超过10亿欧元为到2030年美国以外市场的AI相关增量收入目标，两者统计范围和统计方式不同。来源未提供节省额的计算基准、分区域拆分及更多客户侧合作细节。"
+        }
+      ],
+      "summary": "德国电信举办人工智能投资者日活动，首席执行官Tim Höttges宣布，预计到2027年AI与自动化将为公司带来11亿欧元的总节省额，到2030年在美国以外市场产生超过10亿欧元的AI相关增量收入。公司同时披露其AI架构，包括供智能体发现数据的AI原生统一数据平台（UDP），以及可动态切换模型与厂商技术的分层AI栈。"
+    }
+  ]
+}
